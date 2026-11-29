@@ -97,34 +97,15 @@
     };
   }
 
-  function postPartialForm(data) {
-    const frameName = "dmr-partial-lead";
-    let frame = document.querySelector("iframe[name='" + frameName + "']");
-    if (!frame) {
-      frame = document.createElement("iframe");
-      frame.name = frameName;
-      frame.hidden = true;
-      frame.setAttribute("aria-hidden", "true");
-      frame.tabIndex = -1;
-      document.body.appendChild(frame);
-    }
-
-    const ghost = document.createElement("form");
-    ghost.method = "post";
-    ghost.action = form.action;
-    ghost.target = frameName;
-    ghost.acceptCharset = "UTF-8";
-    ghost.hidden = true;
-    const fields = partialFields(data);
-    Object.keys(fields).forEach(function (key) {
-      const input = document.createElement("input");
-      input.type = "hidden";
-      input.name = key;
-      input.value = fields[key];
-      ghost.appendChild(input);
-    });
-    document.body.appendChild(ghost);
-    ghost.submit();
+  function postPartial(data) {
+    const body = new URLSearchParams(partialFields(data));
+    if (navigator.sendBeacon && navigator.sendBeacon(form.action, body)) return;
+    fetch(form.action, {
+      method: "POST",
+      body: body.toString(),
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      keepalive: true,
+    }).catch(function () {});
   }
 
   function sendPartial() {
@@ -136,7 +117,7 @@
     }
     markPartialSent(data);
     clearTimeout(partialTimer);
-    postPartialForm(data);
+    postPartial(data);
   }
 
   function schedulePartial() {
