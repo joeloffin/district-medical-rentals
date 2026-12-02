@@ -483,6 +483,7 @@ def page_html(loc: dict) -> str:
         <a href="../contact.html">Contact</a>
         <a href="../locations.html">Locations</a>
         <a href="../hsa-fsa.html">HSA/FSA</a>
+        <a href="../surgery-recovery.html">Surgery recovery</a>
         <a href="../privacy.html">Privacy Policy</a>
       </nav>
     </footer>
@@ -636,6 +637,7 @@ def locations_index_html(locations: list[dict]) -> str:
         <a href="contact.html">Contact</a>
         <a href="locations.html">Locations</a>
         <a href="hsa-fsa.html">HSA/FSA</a>
+        <a href="surgery-recovery.html">Surgery recovery</a>
         <a href="privacy.html">Privacy Policy</a>
       </nav>
     </footer>
