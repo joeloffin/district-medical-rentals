@@ -67,6 +67,7 @@ def business_entity() -> dict:
             "itemListElement": [
                 offer("Medical-grade lift chair rental"),
                 offer("Arjo Sara electronic sit-to-stand lift rental"),
+                offer("Sara Stedy lift rental"),
                 offer("Hospital bed rental"),
             ],
         },

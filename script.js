@@ -7,6 +7,9 @@
     "medical-grade-lift-chair": "Medical-grade lift chair",
     "electronic-medical-bed": "Electronic medical bed",
     both: "Both lift chair and bed",
+    "sit-to-stand-lift": "Arjo Sara sit-to-stand lift",
+    "sara-stedy": "Sara Stedy lift",
+    bundle: "Two or more (10% off)",
     "not-sure": "Not sure — please call me",
   };
 
