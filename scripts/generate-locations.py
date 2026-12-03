@@ -206,7 +206,7 @@ def page_html(loc: dict) -> str:
       <section class="quote-band" aria-label="Why rent with us">
         <blockquote>
           <p>
-            Save on expensive medical equipment—borrow clean, medical-grade lift chairs with easy
+            Save on expensive medical equipment—borrow clean, medical-grade equipment with fast
             delivery in {in_place}.
           </p>
         </blockquote>
