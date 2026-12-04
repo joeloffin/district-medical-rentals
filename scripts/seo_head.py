@@ -39,7 +39,7 @@ def offer(name: str, weekly_from: str | None = None) -> dict:
             if weekly_from
             else "Call or text for a quote. "
         )
-        + "Discounts on rentals of 4 weeks or longer; "
+        + "Discounts on rentals of 6 weeks or longer; "
         "save 10% when renting two or more items together. No deposit.",
     }
     if weekly_from:
