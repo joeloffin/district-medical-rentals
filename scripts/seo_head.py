@@ -30,15 +30,26 @@ def abs_url(path: str) -> str:
     return f"{base_url()}/{path.lstrip('/')}"
 
 
-def offer(name: str) -> dict:
-    return {
+def offer(name: str, weekly_from: str | None = None) -> dict:
+    data = {
         "@type": "Offer",
         "itemOffered": {"@type": "Service", "name": name},
         "description": (
-            "Call or text for the weekly rate. Discounts on rentals of 4 weeks or longer; "
-            "save 10% when renting two or more items together. No deposit."
-        ),
+            f"Starting at ${weekly_from} per week. The exact weekly rate can vary by model and rental length. "
+            if weekly_from
+            else "Call or text for a quote. "
+        )
+        + "Discounts on rentals of 4 weeks or longer; "
+        "save 10% when renting two or more items together. No deposit.",
     }
+    if weekly_from:
+        data["priceSpecification"] = {
+            "@type": "UnitPriceSpecification",
+            "minPrice": weekly_from,
+            "priceCurrency": "USD",
+            "unitText": "WEEK",
+        }
+    return data
 
 
 def business_entity() -> dict:
@@ -65,9 +76,9 @@ def business_entity() -> dict:
             "@type": "OfferCatalog",
             "name": "Home recovery equipment rentals",
             "itemListElement": [
-                offer("Medical-grade lift chair rental"),
-                offer("Arjo Sara electronic sit-to-stand lift rental"),
-                offer("Sara Stedy lift rental"),
+                offer("Medical-grade lift chair rental", "100"),
+                offer("Arjo Sara electronic sit-to-stand lift rental", "150"),
+                offer("Sara Stedy lift rental", "150"),
                 offer("Hospital bed rental"),
             ],
         },
@@ -171,8 +182,8 @@ PAGES = {
     "index.html": {
         "title": "Lift Chair & Medical Bed Rentals in DC, MD & VA | District Medical Rentals",
         "description": (
-            "Rent medical-grade lift chairs, sit-to-stand lifts, and electronic medical beds delivered to your home in "
-            "Washington DC, Maryland, and Virginia. Call or text 917-346-5309 for weekly rates."
+            "Rent medical-grade lift chairs from $100 a week and patient lifts from $150 a week, "
+            "delivered in Washington DC, Maryland, and Virginia."
         ),
         "path": "",
         "crumbs": None,
@@ -201,7 +212,7 @@ PAGES = {
     "rates.html": {
         "title": "Lift Chair, Sit-to-Stand & Medical Bed Rental Prices | District Medical Rentals",
         "description": (
-            "Call or text for weekly rates on lift recliners, sit-to-stand lifts, and hospital beds. "
+            "Power lift chairs from $100/week and patient lifts from $150/week. "
             "Save 10% when you rent two or more. No deposit. Delivery in DC, Maryland, and Virginia."
         ),
         "path": "rates.html",

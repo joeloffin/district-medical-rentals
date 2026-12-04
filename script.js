@@ -175,3 +175,222 @@
     HTMLFormElement.prototype.submit.call(form);
   });
 })();
+
+(function () {
+  const form = document.getElementById("delivery-form");
+  const toggle = document.querySelector(".delivery-toggle");
+  const status = document.getElementById("delivery-status");
+  const follow = document.getElementById("delivery-follow");
+  const ask = document.getElementById("delivery-ask");
+  if (!form || !toggle || !status || !follow || !ask) return;
+
+  const partialKey = "dmr-delivery-partial-sent";
+  const deliveryZips = "200012000220003200042000520006200072000820009200102001120012200152001620017200182001920020200242003220036200372004520052200572005920064201052010620109201102011120112201152011720119201202012120124201292013020132201352013620137201412014320144201472014820151201522015520158201642016520166201692017020171201752017620180201812018420186201872019020191201942019720198202042022020230202402024520250202602031720319203732038820390204082041520418204222042720431205102051520520205302053520540205422055120560205652056620591206012060220603206062060720608206092061120612206132061520616206172061820619206202062120622206232062420625206262062820629206302063220634206362063720639206402064520646206502065320656206572065820659206602066120662206642066720670206742067520676206772067820680206842068520686206872068820689206902069220693206952070120705207062070720708207102071120712207142071520716207202072120722207232072420732207332073520736207372074020742207432074420745207462074720748207512075420755207582075920762207632076420765207692077020771207722077420776207772077820779207812078220783207842078520794208122081420815208162081720818208322083320837208382083920841208422085020851208522085320854208552086020861208622086620868208712087220874208762087720878208792088020882208862088920892208942089520896208992090120902209032090420905209062091020912210012100521009210102101221013210142101521017210232102821029210302103121032210342103521036210372104021042210432104421045210462104721048210502105121052210532105421056210572106021061210712107421075210762107721078210822108421085210872109021093211022110421105211082111121113211142111721120211222112821130211312113221133211362114021144211462115221153211542115521156211572115821160211612116221163212012120221204212052120621207212082120921210212112121221213212142121521216212172121821219212202122121222212232122421225212262122721228212292123021231212332123421236212372123921240212442125021251212522128521286212872140121402214032140521409216012160721612216172161921620216232162421625216282162921632216362163821639216402164121644216472164921651216522165321654216552165721658216602166221663216652166621668216712167321676216792170121702217032170421705217102171121713217142171521716217172171821719217222172321727217332173421737217382174021742217462175021754217552175621757217582176221767217692177021771217732177421776217772177821779217802178121782217832178421787217882179021791217932179421795217972179822003220152202522026220272203022031220322203322035220392204122042220432204422046220602206622079221012210222124221252213422150221512215222153221722218022181221822219122192221932220122202222032220422205222062220722209222112221322214223012230222303223042230522306223072230822309223102231122312223142231522401224052240622407224082242722433224382244322448224852250822514225342253522538225422254622551225532255422556225672258022601226022260322610226112262022623226242262522627226302263722639226402264122642226432264422645226462265222654226552265622657226602266322664227012271222713227142271622718227202272422726227282272922733227342273522736227372274022741227422274622747227492281022815228242284222844228452284722853229232294222957229602296822972230052301523024230472305923069231022311123116231172314623192";
+  let partialSent = false;
+  let submitted = false;
+
+  function digitCount(value) {
+    return (value.match(/\d/g) || []).length;
+  }
+
+  function zipDigits(value) {
+    return (value.match(/\d/g) || []).join("").slice(0, 5);
+  }
+
+  function deliversTo(zip) {
+    const digits = zipDigits(zip);
+    if (digits.length !== 5) return null;
+    for (let i = 0; i < deliveryZips.length; i += 5) {
+      if (deliveryZips.slice(i, i + 5) === digits) return true;
+    }
+    return false;
+  }
+
+  const yesMessage = "Yes, we can deliver to this zip code.";
+  const outsideMessage =
+    'Outside our usual area. <a href="sms:+19173465309">Text 917-346-5309</a> and we may still help.';
+
+  function showZipAnswer(zip) {
+    const inRange = deliversTo(zip);
+    if (inRange === null) {
+      follow.hidden = true;
+      return false;
+    }
+    status.classList.remove("is-error");
+    status.classList.toggle("is-yes", inRange);
+    status.innerHTML = inRange ? yesMessage : outsideMessage;
+    follow.hidden = !inRange;
+    return true;
+  }
+
+  function snapshot() {
+    return {
+      name: form.name.value.trim(),
+      phone: form.phone.value.trim(),
+      zip: form.zip.value.trim(),
+    };
+  }
+
+  function qualifies(data) {
+    return digitCount(data.phone) >= 7;
+  }
+
+  function fingerprint(data) {
+    return data.phone.replace(/\D/g, "");
+  }
+
+  function alreadySent(data) {
+    try {
+      return sessionStorage.getItem(partialKey) === fingerprint(data);
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function markSent(data) {
+    partialSent = true;
+    try {
+      sessionStorage.setItem(partialKey, fingerprint(data));
+    } catch (error) {
+      /* storage can be blocked; the in-memory flag still prevents a second send */
+    }
+  }
+
+  function postPartial(data) {
+    const body = new URLSearchParams({
+      _subject: "Unfinished delivery check — District Medical Rentals",
+      _template: "table",
+      _captcha: "false",
+      lead_status: "Started the delivery check but did not send",
+      name: data.name,
+      phone: data.phone,
+      zip: data.zip,
+    });
+    if (navigator.sendBeacon && navigator.sendBeacon(form.action, body)) return;
+    fetch(form.action, {
+      method: "POST",
+      body: body.toString(),
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      keepalive: true,
+    }).catch(function () {});
+  }
+
+  function sendPartial() {
+    if (submitted || partialSent) return;
+    const data = snapshot();
+    if (!qualifies(data) || alreadySent(data)) {
+      if (alreadySent(data)) partialSent = true;
+      return;
+    }
+    markSent(data);
+    postPartial(data);
+  }
+
+  if (/^https?:$/.test(window.location.protocol)) {
+    let nextField = form.querySelector('input[name="_next"]');
+    if (!nextField) {
+      nextField = document.createElement("input");
+      nextField.type = "hidden";
+      nextField.name = "_next";
+      form.appendChild(nextField);
+    }
+    nextField.value = window.location.href.split("#")[0].split("?")[0] + "?delivery=1";
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("delivery") === "1") {
+    form.hidden = false;
+    toggle.setAttribute("aria-expanded", "true");
+    status.textContent = "Thanks. We’ll check your zip and call you.";
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState({}, "", window.location.pathname);
+    }
+  }
+
+  function setOpen(open) {
+    form.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    if (!open) sendPartial();
+  }
+
+  toggle.addEventListener("click", function () {
+    setOpen(form.hidden);
+  });
+
+  form.querySelector(".delivery-close").addEventListener("click", function () {
+    setOpen(false);
+  });
+
+  document.addEventListener("click", function (event) {
+    if (form.hidden) return;
+    if (form.contains(event.target) || toggle.contains(event.target)) return;
+    setOpen(false);
+  });
+
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") sendPartial();
+  });
+  window.addEventListener("pagehide", sendPartial);
+
+  form.zip.addEventListener("input", function () {
+    status.classList.remove("is-error");
+    if (!showZipAnswer(form.zip.value)) {
+      status.textContent = "";
+      status.classList.remove("is-yes");
+      follow.hidden = true;
+    }
+  });
+
+  function postCheck(data) {
+    const inRange = deliversTo(data.zip) === true;
+    const body = new URLSearchParams({
+      _subject: "Delivery check — District Medical Rentals",
+      _template: "table",
+      _captcha: "false",
+      lead_status: inRange
+        ? "Yes, we can deliver to this zip"
+        : "Zip is outside the usual two-hour area",
+      name: data.name,
+      phone: data.phone,
+      zip: data.zip,
+    });
+    if (navigator.sendBeacon && navigator.sendBeacon(form.action, body)) return;
+    fetch(form.action, {
+      method: "POST",
+      body: body.toString(),
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      keepalive: true,
+    }).catch(function () {});
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    status.classList.remove("is-error");
+    const data = snapshot();
+    if (!showZipAnswer(data.zip)) {
+      status.classList.add("is-error");
+      status.textContent = "Enter a 5-digit zip code.";
+      return;
+    }
+    if (deliversTo(data.zip) !== true) return;
+    if (!data.name || !qualifies(data)) {
+      status.classList.add("is-error");
+      status.classList.remove("is-yes");
+      status.textContent = "Add your name and phone.";
+      return;
+    }
+    submitted = true;
+    partialSent = true;
+    try {
+      sessionStorage.setItem(partialKey, fingerprint(data));
+    } catch (error) {
+      /* a blocked store still leaves the in-memory flag set */
+    }
+    postCheck(data);
+    follow.hidden = true;
+    ask.hidden = true;
+    form.classList.add("is-done");
+    status.classList.add("is-yes");
+    status.textContent = data.name + ", we hope you reach out to rent your recovery equipment!";
+  });
+})();
