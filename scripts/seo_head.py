@@ -64,7 +64,8 @@ def business_entity() -> dict:
         "telephone": PHONE,
         "priceRange": "$$",
         "description": (
-            "Medical-grade lift chairs, sit-to-stand patient lifts, and electronic medical beds "
+            "Rent a lift recliner after surgery near you. Medical-grade lift chairs, "
+            "sit-to-stand patient lifts, and electronic medical beds "
             "delivered to homes in Washington DC, Maryland, and Virginia."
         ),
         "areaServed": [
@@ -76,7 +77,7 @@ def business_entity() -> dict:
             "@type": "OfferCatalog",
             "name": "Home recovery equipment rentals",
             "itemListElement": [
-                offer("Medical-grade lift chair rental", "100"),
+                offer("Lift recliner rental after surgery", "100"),
                 offer("Arjo Sara electronic sit-to-stand lift rental", "150"),
                 offer("Sara Stedy lift rental", "150"),
                 offer("Hospital bed rental"),
@@ -180,10 +181,10 @@ def head_block(
 
 PAGES = {
     "index.html": {
-        "title": "Lift Chair & Medical Bed Rentals in DC, MD & VA | District Medical Rentals",
+        "title": "Rent a Recliner After Surgery Near Me | DC, MD & VA",
         "description": (
-            "Rent medical-grade lift chairs from $100 a week and patient lifts from $150 a week, "
-            "delivered in Washington DC, Maryland, and Virginia."
+            "Rent a lift recliner after surgery near you in Washington DC, Maryland, and Virginia. "
+            "Medical-grade chairs from $100 a week, delivered to your home. No deposit."
         ),
         "path": "",
         "crumbs": None,
@@ -210,10 +211,10 @@ PAGES = {
         "business": True,
     },
     "rates.html": {
-        "title": "Lift Chair, Sit-to-Stand & Medical Bed Rental Prices | District Medical Rentals",
+        "title": "Rent a Lift Recliner After Surgery | Weekly Rates",
         "description": (
-            "Power lift chairs from $100/week and patient lifts from $150/week. "
-            "Save 10% when you rent two or more. No deposit. Delivery in DC, Maryland, and Virginia."
+            "Rent a lift recliner after surgery near you from $100 a week. Patient lifts from $150 a week. "
+            "No deposit. Delivery in Washington DC, Maryland, and Virginia."
         ),
         "path": "rates.html",
         "crumbs": [("Home", ""), ("Rates", "rates.html")],
