@@ -663,6 +663,11 @@ a {
   color: var(--blue-dark);
 }
 
+.example-grid-chairs .example-card h3 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
 .example-note,
 .example-retail {
   margin: 0 1rem;

@@ -111,7 +111,7 @@ ARTICLES = [
         "paragraphs": [
             "Hospitals send people home tired. The equipment should not be a project that night. Have the bed or chair in place, plugged in, and tested before discharge.",
             "Keep a light on for bathroom trips. Put the phone within reach. If a recliner is the sleep spot, which some surgeons prefer for a short time, make sure it reclines without trapping you too far back to stand.",
-            "If the plan changes and you are discharged early, call or text us. Same-day delivery is part of how we work.",
+            "If the plan changes and you are discharged early, text us. Same-day delivery is part of how we work.",
         ],
     },
     {
@@ -131,7 +131,7 @@ ARTICLES = [
         "paragraphs": [
             "Every lift recliner and hospital bed is cleaned and sanitized before it goes to the next home. That is our job before delivery. Yours is everyday care: no food ground into the seams, spills wiped up, and pets kept off the sleep surface if you can.",
             "You do not need special chemicals. A damp cloth for the upholstery and a dry check of the hand control is enough for normal use.",
-            "If something spills or the covering is damaged, tell us when you call. We would rather know early.",
+            "If something spills or the covering is damaged, tell us when you text. We would rather know early.",
         ],
     },
     {
@@ -161,7 +161,7 @@ ARTICLES = [
         "paragraphs": [
             "We bring the equipment to the room you choose and set it up. You can help by clearing a path from the entrance: shoes, rugs, and narrow furniture moved for an hour.",
             "Hospital beds need a bit more floor space than a recliner, plus an outlet that is not already overloaded. Measure doorways if you are unsure. A photo of the room, texted to us, saves a surprise.",
-            "Delivery, setup, and later pickup are one fee based on your zone. Call or text 917-346-5309 for that fee.",
+            "Delivery, setup, and later pickup are one fee based on your zone. Text 917-346-5309 for that fee.",
         ],
     },
     {
@@ -251,7 +251,7 @@ ARTICLES = [
         "paragraphs": [
             "If the complaint is “I cannot get out of the chair,” start with a lift recliner. If the complaint is “I cannot sit up or get out of bed,” start with a hospital bed. Plenty of recoveries need both, at different hours.",
             "Daytime in the chair keeps you moving a little. Nighttime in an adjustable bed keeps you positioned. Renting two or more items is 10 percent off.",
-            "Not sure? Say so on the form. We call you back and decide from the surgery, the home, and who is helping.",
+            "Not sure? Say so on the form. We text you back and decide from the surgery, the home, and who is helping.",
         ],
     },
     {
@@ -289,7 +289,7 @@ ARTICLES = [
         "title": "What happens at pickup",
         "description": "When recovery is far enough along, we pick up the lift recliner or hospital bed. You do not take it anywhere.",
         "paragraphs": [
-            "Call or text when you are ready. We schedule a pickup window, the same way we scheduled delivery. Clear the path again so we can roll it out.",
+            "Text when you are ready. We schedule a pickup window, the same way we scheduled delivery. Clear the path again so we can roll it out.",
             "You are not expected to disinfect the equipment yourself. We clean and sanitize it before the next rental. We do ask that it was treated with ordinary care while you had it.",
             "If you want a few more days, say so. Extending is simpler than ending early and realizing the couch is still too low.",
         ],
@@ -309,7 +309,7 @@ ARTICLES = [
         "title": "Do not wait for the first fall",
         "description": "The right time for a lift recliner or hospital bed is before the difficult transfer, not after a fall at home.",
         "paragraphs": [
-            "Families often call us after someone has already slid off a couch or spent a night stuck flat. The rental is more useful the day you come home, when energy is low and habits are not built yet.",
+            "Families often text us after someone has already slid off a couch or spent a night stuck flat. The rental is more useful the day you come home, when energy is low and habits are not built yet.",
             "If a discharge planner, therapist, or family member has already said “that couch is a problem,” believe them. Furniture does not become easier in the first week.",
             "Text 917-346-5309 if the timeline is tight. We answer texts quickly and can often deliver the same day.",
         ],
@@ -321,7 +321,7 @@ ARTICLES = [
         "paragraphs": [
             "Sleeping in a chair every night bothers some people. Living only in a hospital bed bothers others. Using each for what it is good at is a common setup: chair for the hours you are up, bed for the hours you are down.",
             "Put them in the same room if walking between rooms is the risky part. Put them on the same floor as the bathroom either way.",
-            "The bundle discount is 10 percent when you rent two or more items. Call or text 917-346-5309 for weekly rates.",
+            "The bundle discount is 10 percent when you rent two or more items. Text 917-346-5309 for weekly rates.",
         ],
     },
     {
@@ -350,7 +350,7 @@ ARTICLES = [
         "description": "If discharge moves up, a same-day lift recliner or hospital bed delivery can still be ready before you walk in.",
         "paragraphs": [
             "Discharge dates move. A Friday plan becomes a Wednesday afternoon. The house is the part you can still control if the equipment can arrive quickly.",
-            "Call or text as soon as you hear. Tell us the new time and whether anyone will be home to open the door. Same-day and next-day delivery do not add a rush fee.",
+            "Text as soon as you hear. Tell us the new time and whether anyone will be home to open the door. Same-day and next-day delivery do not add a rush fee.",
             "If we delivered early, you are already done. That is the calmer version of this story, and it is available whenever the surgery date is known.",
         ],
     },

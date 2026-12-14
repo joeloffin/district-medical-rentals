@@ -10,7 +10,7 @@
     "sit-to-stand-lift": "Arjo Sara sit-to-stand lift",
     "sara-stedy": "Sara Stedy lift",
     bundle: "Two or more (10% off)",
-    "not-sure": "Not sure — please call me",
+    "not-sure": "Not sure — please text me",
   };
 
   const itemReadable = form.querySelector('input[name="rental_item"]');
@@ -34,7 +34,7 @@
   if (params.get("sent") === "1") {
     status.classList.remove("is-error");
     status.textContent =
-      "Thank you. We received your request and will call you soon.";
+      "Thank you. We received your request and will text you soon.";
     if (window.history && window.history.replaceState) {
       window.history.replaceState({}, "", window.location.pathname);
     }
@@ -301,7 +301,7 @@
   if (params.get("delivery") === "1") {
     form.hidden = false;
     toggle.setAttribute("aria-expanded", "true");
-    status.textContent = "Thanks. We’ll check your zip and call you.";
+    status.textContent = "Thanks. We’ll check your zip and text you.";
     if (window.history && window.history.replaceState) {
       window.history.replaceState({}, "", window.location.pathname);
     }

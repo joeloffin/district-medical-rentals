@@ -60,7 +60,7 @@ GUIDES = [
             {
                 "h2": "What to set up before surgery day",
                 "paragraphs": [
-                    "Same-day and next-day delivery cover homes in Washington, DC, Maryland, and Northern Virginia. There is no deposit. Rentals of four weeks or longer are discounted. Call or text 917-346-5309 and tell us the surgery date, whether reconstruction is planned, and if a caregiver will be helping with transfers.",
+                    "Same-day and next-day delivery cover homes in Washington, DC, Maryland, and Northern Virginia. There is no deposit. Rentals of four weeks or longer are discounted. Text 917-346-5309 and tell us the surgery date, whether reconstruction is planned, and if a caregiver will be helping with transfers.",
                     "A rental may qualify for HSA or FSA reimbursement when it is medically necessary. Your plan administrator decides. We can give you an itemized receipt.",
                 ],
                 "items": [
@@ -124,7 +124,7 @@ GUIDES = [
                 "h2": "Have it in the house before discharge",
                 "paragraphs": [
                     "Families coming home from hospitals across Northern Virginia, Maryland, and Washington, DC do better when the chair is already plugged in. We deliver same day and next day, including before the operation. Tell us about stairs, narrow hallways, and which floor you will live on. A lot of hip recoveries happen entirely on the main floor.",
-                    "There is no deposit. Two or more items are 10 percent off, and rentals of four weeks or longer are discounted. Call or text 917-346-5309 with the surgery date and which hip. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
+                    "There is no deposit. Two or more items are 10 percent off, and rentals of four weeks or longer are discounted. Text 917-346-5309 with the surgery date and which hip. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                 ],
                 "items": [
                     "Walker or cane parked beside the chair, not across the room",
@@ -186,7 +186,7 @@ GUIDES = [
             {
                 "h2": "Delivery before the knee is done",
                 "paragraphs": [
-                    "We deliver across Washington, DC, Maryland, and Virginia, including Fairfax, Rockville, Silver Spring, Alexandria, and Baltimore. Same-day and next-day delivery include the days before surgery. There is no deposit. Call or text 917-346-5309 with the date and which knee.",
+                    "We deliver across Washington, DC, Maryland, and Virginia, including Fairfax, Rockville, Silver Spring, Alexandria, and Baltimore. Same-day and next-day delivery include the days before surgery. There is no deposit. Text 917-346-5309 with the date and which knee.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides, and an itemized receipt is available.",
                 ],
                 "items": [
@@ -208,7 +208,7 @@ GUIDES = [
             },
             {
                 "q": "What if both knees are being replaced?",
-                "a": "Standing is harder when neither leg is a reliable pusher. A lift chair and a clear path matter more, and a caregiver may need a sit-to-stand lift for the first transfers. Tell us it is both knees when you call.",
+                "a": "Standing is harder when neither leg is a reliable pusher. A lift chair and a clear path matter more, and a caregiver may need a sit-to-stand lift for the first transfers. Tell us it is both knees when you text.",
             },
             {
                 "q": "Can you deliver before my knee surgery in the DMV?",
@@ -249,7 +249,7 @@ GUIDES = [
             {
                 "h2": "Set the room up before you come home",
                 "paragraphs": [
-                    "People return to homes in Bethesda, Arlington, Fairfax, Prince George’s County, and the rest of the region from spine programs all over Washington, DC, Maryland, and Virginia. We can deliver before the surgery so the first night is not a furniture project. Call or text 917-346-5309 with the date and whether stairs are involved.",
+                    "People return to homes in Bethesda, Arlington, Fairfax, Prince George’s County, and the rest of the region from spine programs all over Washington, DC, Maryland, and Virginia. We can deliver before the surgery so the first night is not a furniture project. Text 917-346-5309 with the date and whether stairs are involved.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides. We provide an itemized receipt.",
                 ],
                 "items": [
@@ -312,7 +312,7 @@ GUIDES = [
             {
                 "h2": "Before you leave for the hospital",
                 "paragraphs": [
-                    "Have the bed or chair in place in Bethesda, Arlington, Silver Spring, Alexandria, or wherever home is. Same-day and next-day delivery are available, including before the operation. Call or text 917-346-5309. Two or more items are 10 percent off, and four weeks or longer is discounted.",
+                    "Have the bed or chair in place in Bethesda, Arlington, Silver Spring, Alexandria, or wherever home is. Same-day and next-day delivery are available, including before the operation. Text 917-346-5309. Two or more items are 10 percent off, and four weeks or longer is discounted.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                 ],
                 "items": [
@@ -369,7 +369,7 @@ GUIDES = [
                 "h2": "Sleep, the bed, and help from someone else",
                 "paragraphs": [
                     "If a recliner is the night plan, make sure it reclines without trapping you so far back that standing feels like a fall. Test it while someone is with you. If you would rather sleep in a bed, an electronic hospital bed raises the head and keeps that angle all night, which a wedge pillow will not.",
-                    "Caregivers should not pull on the surgical arm to help you up. If transfers need real lifting, an Arjo Sara sit-to-stand lift holds you by the legs and handles instead of the shoulder. The Sara Stedy steadies shorter stands when your legs are fine and balance is the only gap. Call or text 917-346-5309 and say which shoulder.",
+                    "Caregivers should not pull on the surgical arm to help you up. If transfers need real lifting, an Arjo Sara sit-to-stand lift holds you by the legs and handles instead of the shoulder. The Sara Stedy steadies shorter stands when your legs are fine and balance is the only gap. Text 917-346-5309 and say which shoulder.",
                 ],
             },
             {
@@ -438,7 +438,7 @@ GUIDES = [
             {
                 "h2": "What to have ready",
                 "paragraphs": [
-                    "Call or text 917-346-5309 with the surgery date and whether you will be on the main floor. Two or more items are 10 percent off. Rentals of four weeks or longer are discounted. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
+                    "Text 917-346-5309 with the surgery date and whether you will be on the main floor. Two or more items are 10 percent off. Rentals of four weeks or longer are discounted. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                     "Move the recovery spot close to a bathroom. Stairs and a fresh sternum are a bad pair if you can avoid them for the first stretch.",
                 ],
                 "items": [
@@ -499,9 +499,9 @@ GUIDES = [
                 ],
             },
             {
-                "h2": "Call before the surgery date",
+                "h2": "Text before the surgery date",
                 "paragraphs": [
-                    "Call or text 917-346-5309 with the procedure and the date. Same-day and next-day delivery are available. Rentals of four weeks or longer are discounted. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
+                    "Text 917-346-5309 with the procedure and the date. Same-day and next-day delivery are available. Rentals of four weeks or longer are discounted. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                     "Clear a path on one floor if you can. Stairs plus a fresh abdominal incision are worth avoiding for the first days.",
                 ],
                 "items": [
@@ -558,7 +558,7 @@ GUIDES = [
                 "h2": "Help without pulling",
                 "paragraphs": [
                     "A partner should not yank you forward by the hands. If you need that much help, an Arjo Sara sit-to-stand lift is the right tool, and the Sara Stedy covers shorter stands you can share. Most hysterectomy recoveries do not need a patient lift. It is there when dizziness, weakness, or a larger abdominal incision makes transfers unsafe.",
-                    "We deliver across Washington, DC, Maryland, and Virginia, including before surgery. There is no deposit. Call or text 917-346-5309 and tell us the date and whether the hysterectomy is abdominal or minimally invasive, so we know how much help with standing you are expecting.",
+                    "We deliver across Washington, DC, Maryland, and Virginia, including before surgery. There is no deposit. Text 917-346-5309 and tell us the date and whether the hysterectomy is abdominal or minimally invasive, so we know how much help with standing you are expecting.",
                 ],
             },
             {
@@ -613,7 +613,7 @@ GUIDES = [
             {
                 "h2": "Fit the chair to the person and the room",
                 "paragraphs": [
-                    "A chair that is too narrow is not a recovery plan. When you call, tell us the doorway widths, the room you have in mind, and the fit you need. We would rather place the right chair once than swap it after you are home sore. The lift brings you forward to stand so you are not rocking for momentum against a fresh incision.",
+                    "A chair that is too narrow is not a recovery plan. When you text, tell us the doorway widths, the room you have in mind, and the fit you need. We would rather place the right chair once than swap it after you are home sore. The lift brings you forward to stand so you are not rocking for momentum against a fresh incision.",
                     "Hold a pillow to the abdomen as you rise if that feels better. Keep drinks on a table beside you. Bending to the floor for a water bottle is an unnecessary pull on the incisions.",
                 ],
             },
@@ -627,7 +627,7 @@ GUIDES = [
             {
                 "h2": "Delivery across the region",
                 "paragraphs": [
-                    "We deliver to homes in Washington, DC, Baltimore, Fairfax, Prince George’s County, Montgomery County, and the rest of Maryland and Virginia. Same-day and next-day delivery include the day before surgery. Call or text 917-346-5309.",
+                    "We deliver to homes in Washington, DC, Baltimore, Fairfax, Prince George’s County, Montgomery County, and the rest of Maryland and Virginia. Same-day and next-day delivery include the day before surgery. Text 917-346-5309.",
                     "Rentals of four weeks or longer are discounted. A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                 ],
                 "items": [
@@ -649,7 +649,7 @@ GUIDES = [
             },
             {
                 "q": "What if I cannot stand even with a lift chair?",
-                "a": "Then a sit-to-stand lift is the conversation, not a bigger push from the family. Tell us that on the first call.",
+                "a": "Then a sit-to-stand lift is the conversation, not a bigger push from the family. Tell us that in your first text.",
             },
             {
                 "q": "Do you deliver bariatric recovery equipment in the DMV?",
@@ -690,7 +690,7 @@ GUIDES = [
             {
                 "h2": "Book it with the surgery date",
                 "paragraphs": [
-                    "Call or text 917-346-5309. Same-day and next-day delivery include the day before you go in, which is the easy day to set the room up. Four weeks or longer is discounted.",
+                    "Text 917-346-5309. Same-day and next-day delivery include the day before you go in, which is the easy day to set the room up. Four weeks or longer is discounted.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides, and we can provide an itemized receipt.",
                 ],
                 "items": [
@@ -747,7 +747,7 @@ GUIDES = [
                 "h2": "Help that does not compress the chest",
                 "paragraphs": [
                     "Caregivers should not hug you under the arms and haul. That squeezes the side that hurts and is how helpers get hurt too. If you cannot stand with the chair, an Arjo Sara sit-to-stand lift raises you by the legs and handles. The Sara Stedy is the lighter standing aid when you can take weight and need steadiness for a short move.",
-                    "We deliver the bed, the chair, or both in Washington, DC, Maryland, and Virginia. Both together are 10 percent off. There is no deposit. Call or text 917-346-5309 and mention lung surgery so we plan for head elevation from the start.",
+                    "We deliver the bed, the chair, or both in Washington, DC, Maryland, and Virginia. Both together are 10 percent off. There is no deposit. Text 917-346-5309 and mention lung surgery so we plan for head elevation from the start.",
                 ],
             },
             {
@@ -816,7 +816,7 @@ GUIDES = [
             {
                 "h2": "Set it up before the nerve block wears off",
                 "paragraphs": [
-                    "The chair should be in the house before you get home, not that evening. Same-day and next-day delivery cover Fairfax, Rockville, Alexandria, Arlington, and the wider DMV. Call or text 917-346-5309. Two or more items are 10 percent off. Four weeks or longer is discounted.",
+                    "The chair should be in the house before you get home, not that evening. Same-day and next-day delivery cover Fairfax, Rockville, Alexandria, Arlington, and the wider DMV. Text 917-346-5309. Two or more items are 10 percent off. Four weeks or longer is discounted.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                 ],
                 "items": [
@@ -873,7 +873,7 @@ GUIDES = [
                 "h2": "Bed height is a fall plan",
                 "paragraphs": [
                     "An electronic hospital bed set at the right height lets them sit on the edge with both feet down before any stand. Too low is a drop. Too high is a slide. Rails, if you want them, are a handhold for turning, not a restraint. Line the bed up with the chair so the transfer is one step.",
-                    "We deliver in Washington, DC, Maryland, and Virginia, including the day someone is discharged from rehab. There is no deposit. The bed and the chair together are 10 percent off. Call or text 917-346-5309 as soon as the discharge date is even a guess.",
+                    "We deliver in Washington, DC, Maryland, and Virginia, including the day someone is discharged from rehab. There is no deposit. The bed and the chair together are 10 percent off. Text 917-346-5309 as soon as the discharge date is even a guess.",
                 ],
             },
             {
@@ -901,7 +901,7 @@ GUIDES = [
             },
             {
                 "q": "Can you deliver on discharge day?",
-                "a": "Often yes. Same-day and next-day delivery cover the DMV. Call when the rehab unit first mentions a date, not when the car is in the driveway.",
+                "a": "Often yes. Same-day and next-day delivery cover the DMV. Text when the rehab unit first mentions a date, not when the car is in the driveway.",
             },
             {
                 "q": "Where do you deliver hip fracture equipment?",
@@ -942,7 +942,7 @@ GUIDES = [
             {
                 "h2": "Have it waiting before the birth",
                 "paragraphs": [
-                    "Scheduled C-sections are easy to plan. Call or text 917-346-5309 with the date. If the birth moves faster than the plan, same-day and next-day delivery still cover the region. Four weeks or longer is discounted, which fits the lifting limits many people are given.",
+                    "Scheduled C-sections are easy to plan. Text 917-346-5309 with the date. If the birth moves faster than the plan, same-day and next-day delivery still cover the region. Four weeks or longer is discounted, which fits the lifting limits many people are given.",
                     "A rental may qualify for HSA or FSA reimbursement when medically necessary. Your plan administrator decides.",
                 ],
                 "items": [
@@ -999,7 +999,7 @@ GUIDES = [
                 "h2": "Larger repairs and previous abdominal surgery",
                 "paragraphs": [
                     "Incisional and ventral hernias often follow earlier surgery, and the people having them may already struggle with chairs. Tell us if standing was hard before the operation. A wider lift chair is available. If a caregiver has to lift you, use an Arjo Sara sit-to-stand lift or a Sara Stedy instead of a family member’s back.",
-                    "We deliver in Washington, DC, Maryland, and Virginia, including before the surgery date. There is no deposit. Call or text 917-346-5309 and say open or laparoscopic, and where the hernia is, so we know how cautious the stands need to be.",
+                    "We deliver in Washington, DC, Maryland, and Virginia, including before the surgery date. There is no deposit. Text 917-346-5309 and say open or laparoscopic, and where the hernia is, so we know how cautious the stands need to be.",
                 ],
             },
             {
@@ -1062,7 +1062,7 @@ GUIDES = [
                 "h2": "The room, the wheelchair, and the caregiver",
                 "paragraphs": [
                     "Leave room for the wheelchair to come alongside the bed and the chair. A tight bedroom causes more falls than a missing gadget. We look at that path at delivery and set the bed where the transfer stays straight. Caregivers learn the controls the same day. They should not be lifting under the arms.",
-                    "We deliver in Washington, DC, Maryland, and Virginia, including the day someone leaves rehab. There is no deposit. Bed and chair together are 10 percent off. Call or text 917-346-5309 early. Limb loss recoveries are easier to equip before the ambulance or the family car arrives.",
+                    "We deliver in Washington, DC, Maryland, and Virginia, including the day someone leaves rehab. There is no deposit. Bed and chair together are 10 percent off. Text 917-346-5309 early. Limb loss recoveries are easier to equip before the ambulance or the family car arrives.",
                 ],
             },
             {
@@ -1086,11 +1086,11 @@ GUIDES = [
             },
             {
                 "q": "Is a sit-to-stand lift appropriate right after amputation?",
-                "a": "Only if the person can bear weight the way their therapist allows and can hold the handles. If they cannot stand, say that when you call so we do not bring a standing aid for a transfer that should not be a stand.",
+                "a": "Only if the person can bear weight the way their therapist allows and can hold the handles. If they cannot stand, say that when you text so we do not bring a standing aid for a transfer that should not be a stand.",
             },
             {
                 "q": "Can you set this up before rehab discharge?",
-                "a": "Yes. Call when a date is first discussed. Same-day and next-day delivery cover homes in the DMV.",
+                "a": "Yes. Text when a date is first discussed. Same-day and next-day delivery cover homes in the DMV.",
             },
             {
                 "q": "Where do you deliver amputation recovery equipment?",
@@ -1153,7 +1153,7 @@ def page_shell(*, title: str, description: str, path: str, graph: list, h1: str,
       <img class="footer-logo" src="../images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Medical-grade lift chairs, sit-to-stand lifts, and beds delivered in DC, Maryland, and Virginia.</p>
-      <p><a href="tel:+19173465309">917-346-5309</a></p>
+      <p><a href="sms:+19173465309">Text 917-346-5309</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
         <a href="../about.html">About</a>
@@ -1240,7 +1240,7 @@ def render_guide(guide: dict) -> str:
     parts.append("        </p>")
     parts.append("        <div class=\"article-links\">")
     parts.append("          <a class=\"btn btn-primary\" href=\"../contact.html\">Book Now</a>")
-    parts.append("          <a class=\"btn btn-outline\" href=\"tel:+19173465309\">Call or text 917-346-5309</a>")
+    parts.append("          <a class=\"btn btn-outline\" href=\"sms:+19173465309\">Text 917-346-5309</a>")
     parts.append("        </div>")
     parts.append("        <h2>Related recovery guides</h2>")
     parts.append("        <ul>")
@@ -1325,8 +1325,7 @@ def render_hub() -> str:
         </p>
         <p>
           District Medical Rentals LLC delivers the equipment, sets it up, and picks it up when
-          recovery moves on. There is no deposit. Two or more items are 10 percent off. Call or
-          text <a href="tel:+19173465309">917-346-5309</a>, or start with the guide that matches
+          recovery moves on. There is no deposit. Two or more items are 10 percent off. Text <a href="sms:+19173465309">917-346-5309</a>, or start with the guide that matches
           the procedure. This is general information, not medical advice.
         </p>
       </article>
@@ -1388,7 +1387,7 @@ def render_hub() -> str:
       <img class="footer-logo" src="images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Medical-grade lift chairs, sit-to-stand lifts, and beds delivered in DC, Maryland, and Virginia.</p>
-      <p><a href="tel:+19173465309">917-346-5309</a></p>
+      <p><a href="sms:+19173465309">Text 917-346-5309</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
         <a href="about.html">About</a>

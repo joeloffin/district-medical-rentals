@@ -37,7 +37,7 @@ def offer(name: str, weekly_from: str | None = None) -> dict:
         "description": (
             f"Starting at ${weekly_from} per week. The exact weekly rate can vary by model and rental length. "
             if weekly_from
-            else "Call or text for a quote. "
+            else "Text for a quote. "
         )
         + "Discounts on rentals of 6 weeks or longer; "
         "save 10% when renting two or more items together. No deposit.",
@@ -224,7 +224,7 @@ PAGES = {
         "title": "Book a Lift Chair, Sit-to-Stand Lift, or Medical Bed | District Medical Rentals",
         "description": (
             "Request a lift chair, sit-to-stand patient lift, or medical bed rental delivered in DC, Maryland, or Virginia. "
-            "Send a quick form or call 917-346-5309 and we’ll confirm your delivery."
+            "Send a quick form or text 917-346-5309 and we’ll confirm your delivery."
         ),
         "path": "contact.html",
         "crumbs": [("Home", ""), ("Contact", "contact.html")],
