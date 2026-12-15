@@ -394,3 +394,144 @@
     status.textContent = data.name + ", we hope you reach out to rent your recovery equipment!";
   });
 })();
+
+(function () {
+  const form = document.getElementById("text-request");
+  const status = document.getElementById("form-status");
+  if (!form || !status) return;
+
+  const equipmentBoxes = [
+    document.getElementById("equip-lift"),
+    document.getElementById("equip-patient"),
+    document.getElementById("equip-bed"),
+  ];
+  const weeksValue = document.getElementById("weeks-value");
+  const weeksMinus = document.getElementById("weeks-minus");
+  const weeksPlus = document.getElementById("weeks-plus");
+  const sendBtn = document.getElementById("send-request");
+  const minWeeks = 2;
+  const maxWeeks = 52;
+  let weeks = 4;
+
+  form.target = "text-request-frame";
+  form.setAttribute("method", "post");
+  form.method = "post";
+
+  const item = new URLSearchParams(window.location.search).get("item");
+  if (item === "patient-lift" && equipmentBoxes[1]) equipmentBoxes[1].checked = true;
+  if (item === "bed" && equipmentBoxes[2]) equipmentBoxes[2].checked = true;
+
+  const today = new Date();
+  const todayValue = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, "0"),
+    String(today.getDate()).padStart(2, "0"),
+  ].join("-");
+  form.need_date.value = todayValue;
+
+  function clean(value) {
+    return value.replace(/[\r\n]+/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function emailOk(value) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function ready() {
+    return clean(form.name.value) && emailOk(clean(form.email.value)) && clean(form.zip.value);
+  }
+
+  function equipmentLine() {
+    const picked = equipmentBoxes
+      .filter(function (box) {
+        return box && box.checked;
+      })
+      .map(function (box) {
+        return box.value;
+      });
+    return picked.length ? picked.join(", ") : "Not selected";
+  }
+
+  function needLine() {
+    const value = form.need_date.value;
+    const parts = value.split("-");
+    if (parts.length !== 3) return "as soon as you can";
+    const date = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    if (isNaN(date.getTime())) return "as soon as you can";
+    return date.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+  }
+
+  function messageBody() {
+    const lines = [
+      "Hi, this is " + clean(form.name.value) + " in " + clean(form.zip.value) + ".",
+      "Email: " + clean(form.email.value),
+      "Equipment: " + equipmentLine(),
+      "How long: " + weeks + " weeks",
+      "Need it: " + needLine(),
+    ];
+    const limitations = clean(form.limitations.value);
+    if (limitations) lines.push("Limitations: " + limitations);
+    return lines.join("\n");
+  }
+
+  function renderWeeks() {
+    weeksValue.textContent = weeks + " weeks";
+    weeksMinus.disabled = weeks <= minWeeks;
+    weeksPlus.disabled = weeks >= maxWeeks;
+  }
+
+  function refreshSend() {
+    if (sendBtn) sendBtn.disabled = !ready();
+  }
+
+  weeksMinus.addEventListener("click", function () {
+    if (weeks > minWeeks) weeks -= 1;
+    renderWeeks();
+  });
+
+  weeksPlus.addEventListener("click", function () {
+    if (weeks < maxWeeks) weeks += 1;
+    renderWeeks();
+  });
+
+  form.addEventListener("input", function () {
+    status.classList.remove("is-error");
+    refreshSend();
+  });
+
+  renderWeeks();
+  refreshSend();
+
+  function openText(body) {
+    const link = document.createElement("a");
+    link.href = "sms:+19173465309?&body=" + encodeURIComponent(body);
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    status.classList.remove("is-error");
+
+    if (!ready()) {
+      status.classList.add("is-error");
+      status.textContent = "Please add your name, email, and zip code.";
+      refreshSend();
+      return;
+    }
+
+    const body = messageBody();
+    form.equipment.value = equipmentLine();
+    form.how_long.value = weeks + " weeks";
+    form.need_it.value = needLine();
+    form._replyto.value = clean(form.email.value);
+    form.message.value = body;
+
+    HTMLFormElement.prototype.submit.call(form);
+
+    status.textContent =
+      "Your request is sent. If Messages opened, send that text too. If it did not, we already have this.";
+    openText(body);
+  });
+})();

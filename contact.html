@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- seo:start -->
     <title>Book a Lift Chair, Sit-to-Stand Lift, or Medical Bed | District Medical Rentals</title>
-    <meta name="description" content="Request a lift chair, sit-to-stand patient lift, or medical bed rental delivered in DC, Maryland, or Virginia. Send a quick form or text 917-346-5309 and we’ll confirm your delivery." />
+    <meta name="description" content="Fill this out and press the button to text a rental request for a lift chair, patient lift, or medical bed in DC, Maryland, or Virginia. We’ll get back to you as soon as we can." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://districtmedicalrentals.com/contact.html" />
     <meta name="theme-color" content="#0b3a66" />
@@ -13,7 +13,7 @@
     <meta property="og:site_name" content="District Medical Rentals" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Book a Lift Chair, Sit-to-Stand Lift, or Medical Bed | District Medical Rentals" />
-    <meta property="og:description" content="Request a lift chair, sit-to-stand patient lift, or medical bed rental delivered in DC, Maryland, or Virginia. Send a quick form or text 917-346-5309 and we’ll confirm your delivery." />
+    <meta property="og:description" content="Fill this out and press the button to text a rental request for a lift chair, patient lift, or medical bed in DC, Maryland, or Virginia. We’ll get back to you as soon as we can." />
     <meta property="og:url" content="https://districtmedicalrentals.com/contact.html" />
     <meta property="og:image" content="https://districtmedicalrentals.com/images/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -21,7 +21,7 @@
     <meta property="og:image:alt" content="District Medical Rentals logo over a lift chair" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Book a Lift Chair, Sit-to-Stand Lift, or Medical Bed | District Medical Rentals" />
-    <meta name="twitter:description" content="Request a lift chair, sit-to-stand patient lift, or medical bed rental delivered in DC, Maryland, or Virginia. Send a quick form or text 917-346-5309 and we’ll confirm your delivery." />
+    <meta name="twitter:description" content="Fill this out and press the button to text a rental request for a lift chair, patient lift, or medical bed in DC, Maryland, or Virginia. We’ll get back to you as soon as we can." />
     <meta name="twitter:image" content="https://districtmedicalrentals.com/images/og-image.jpg" />
     <script type="application/ld+json">
       {
@@ -57,7 +57,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=sleek-request2" />
   </head>
   <body class="no-sticky">
     <header class="site-header">
@@ -80,54 +80,42 @@
         <h1>Contact</h1>
       </header>
 
-      <aside class="text-callout" aria-label="Text us">
+      <aside class="text-callout" aria-label="How this request works">
         <span class="text-callout-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" /><path d="M8 10h.01M12 10h.01M16 10h.01" /></svg>
         </span>
         <div class="text-callout-copy">
           <p>
-            Send a quick request below and we will reach out immediately, or text us directly at
-            <a href="sms:+19173465309">917-346-5309</a>.
+            Fill this out and press the button. It sends a text request to us. We’ll get back to you ASAP! Prefer to
+            call? Reach us at
+            <a href="tel:+19173465309">917-346-5309</a>.
           </p>
         </div>
-        <a class="btn btn-primary" href="sms:+19173465309">Text Us</a>
       </aside>
 
       <form
         class="contact-form"
-        id="rental-form"
+        id="text-request"
         action="https://formsubmit.co/offin.joel@gmail.com"
         method="post"
         enctype="application/x-www-form-urlencoded"
         accept-charset="UTF-8"
-        novalidate
       >
-        <input type="hidden" name="_subject" value="New rental request — District Medical Rentals" />
+        <input type="hidden" name="_subject" value="Rental text request — District Medical Rentals" />
         <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="rental_item" value="" />
+        <input type="hidden" name="_replyto" value="" />
+        <input type="hidden" name="equipment" value="Lift recliner" />
+        <input type="hidden" name="how_long" value="4 weeks" />
+        <input type="hidden" name="need_it" value="as soon as you can" />
+        <input type="hidden" name="message" value="" />
         <div class="form-row">
           <label for="name">Your name</label>
-          <input
-            id="name"
-            name="name"
-            type="text"
-            autocomplete="name"
-            required
-            placeholder="Full name"
-          />
+          <input id="name" name="name" type="text" autocomplete="name" required placeholder="Full name" />
         </div>
         <div class="form-row">
-          <label for="phone">Phone number</label>
-          <input
-            id="phone"
-            name="phone"
-            type="tel"
-            autocomplete="tel"
-            required
-            inputmode="tel"
-            placeholder="917-555-1234"
-          />
+          <label for="email">Email for the invoice and rental agreement</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
         </div>
         <div class="form-row">
           <label for="zip">Delivery zip code</label>
@@ -142,30 +130,49 @@
             placeholder="20001"
           />
         </div>
+        <fieldset class="form-row equip-choices">
+          <legend>Equipment</legend>
+          <label class="check-option">
+            <input id="equip-lift" type="checkbox" value="Lift recliner" checked />
+            Lift recliner
+          </label>
+          <label class="check-option">
+            <input id="equip-patient" type="checkbox" value="Patient lift" />
+            Patient lift
+          </label>
+          <label class="check-option">
+            <input id="equip-bed" type="checkbox" value="Electronic medical bed" />
+            Electronic medical bed
+          </label>
+        </fieldset>
         <div class="form-row">
-          <label for="item">What would you like to rent?</label>
-          <select id="item" name="item" required>
-            <option value="" disabled selected>Choose one</option>
-            <option value="medical-grade-lift-chair">Medical-grade lift chair</option>
-            <option value="electronic-medical-bed">Electronic medical bed</option>
-            <option value="sit-to-stand-lift">Arjo Sara sit-to-stand lift</option>
-            <option value="sara-stedy">Sara Stedy lift</option>
-            <option value="bundle">Two or more (10% off)</option>
-            <option value="not-sure">Not sure — please text me</option>
-          </select>
+          <span id="weeks-label">How long would you like to rent equipment</span>
+          <div class="week-stepper" role="group" aria-labelledby="weeks-label">
+            <button type="button" id="weeks-minus" aria-label="Fewer weeks">−</button>
+            <span class="week-value" id="weeks-value">4 weeks</span>
+            <button type="button" id="weeks-plus" aria-label="More weeks">+</button>
+          </div>
         </div>
         <div class="form-row">
-          <label for="notes">Notes (optional)</label>
+          <label for="need-date">How soon do you need the equipment <span class="optional-tag">(optional)</span></label>
+          <input id="need-date" name="need_date" type="date" />
+        </div>
+        <div class="form-row">
+          <label for="limitations">
+            Let us know if you have any mobility limitations so we can choose the best chair for you
+            <span class="optional-tag">(optional)</span>
+          </label>
           <textarea
-            id="notes"
-            name="notes"
-            rows="4"
-            placeholder="Anything we can answer—the surgery, timing, stairs, pickup date, questions, etc."
+            id="limitations"
+            name="limitations"
+            rows="2"
+            placeholder="Example: shoulder surgery, cannot use my right arm."
           ></textarea>
         </div>
-        <button class="btn btn-primary btn-block" type="submit">Send my request</button>
+        <button class="btn btn-primary btn-block" id="send-request" type="submit">Send text request</button>
         <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
       </form>
+      <iframe class="text-request-frame" name="text-request-frame" title=""></iframe>
 
       <section class="next-steps" aria-labelledby="next-heading">
         <h2 id="next-heading">What happens next</h2>
@@ -194,7 +201,11 @@
         Virginia.
       </p>
       <p>
-        <a href="sms:+19173465309">Text 917-346-5309</a>
+        <a href="/contact.html?item=lift-recliner">Text 917-346-5309</a>
+      </p>
+      <p class="footer-mail">
+        <a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a>
+        <a href="mailto:rentals@districtmedicalrentals.com">rentals@districtmedicalrentals.com</a>
       </p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
@@ -208,6 +219,6 @@
       </nav>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=today-date"></script>
   </body>
 </html>

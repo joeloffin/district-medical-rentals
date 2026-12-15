@@ -223,8 +223,8 @@ PAGES = {
     "contact.html": {
         "title": "Book a Lift Chair, Sit-to-Stand Lift, or Medical Bed | District Medical Rentals",
         "description": (
-            "Request a lift chair, sit-to-stand patient lift, or medical bed rental delivered in DC, Maryland, or Virginia. "
-            "Send a quick form or text 917-346-5309 and we’ll confirm your delivery."
+            "Fill this out and press the button to text a rental request for a lift chair, patient lift, or medical bed "
+            "in DC, Maryland, or Virginia. We’ll get back to you as soon as we can."
         ),
         "path": "contact.html",
         "crumbs": [("Home", ""), ("Contact", "contact.html")],
