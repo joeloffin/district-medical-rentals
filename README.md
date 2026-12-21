@@ -42,7 +42,7 @@ Then visit [http://localhost:5173](http://localhost:5173).
 
 ## Contact
 
-Phone on site: **917-346-5309**
+Phone on site: **202-525-6184**
 
 Rental requests from the contact form are emailed to **offin.joel@gmail.com** via [FormSubmit](https://formsubmit.co) (standard form POST).
 

@@ -161,7 +161,7 @@ ARTICLES = [
         "paragraphs": [
             "We bring the equipment to the room you choose and set it up. You can help by clearing a path from the entrance: shoes, rugs, and narrow furniture moved for an hour.",
             "Hospital beds need a bit more floor space than a recliner, plus an outlet that is not already overloaded. Measure doorways if you are unsure. A photo of the room, texted to us, saves a surprise.",
-            "Delivery, setup, and later pickup are one fee based on your zone. Text 917-346-5309 for that fee.",
+            "Delivery, setup, and later pickup are one fee based on your zone. Text 202-525-6184 for that fee.",
         ],
     },
     {
@@ -311,7 +311,7 @@ ARTICLES = [
         "paragraphs": [
             "Families often text us after someone has already slid off a couch or spent a night stuck flat. The rental is more useful the day you come home, when energy is low and habits are not built yet.",
             "If a discharge planner, therapist, or family member has already said “that couch is a problem,” believe them. Furniture does not become easier in the first week.",
-            "Text 917-346-5309 if the timeline is tight. We answer texts quickly and can often deliver the same day.",
+            "Text 202-525-6184 if the timeline is tight. We answer texts quickly and can often deliver the same day.",
         ],
     },
     {
@@ -321,7 +321,7 @@ ARTICLES = [
         "paragraphs": [
             "Sleeping in a chair every night bothers some people. Living only in a hospital bed bothers others. Using each for what it is good at is a common setup: chair for the hours you are up, bed for the hours you are down.",
             "Put them in the same room if walking between rooms is the risky part. Put them on the same floor as the bathroom either way.",
-            "The bundle discount is 10 percent when you rent two or more items. Text 917-346-5309 for weekly rates.",
+            "The bundle discount is 10 percent when you rent two or more items. Text 202-525-6184 for weekly rates.",
         ],
     },
     {

@@ -279,7 +279,7 @@ def main():
     draw.rectangle((0, foot, W, H), fill=DEEP)
     draw.rectangle((0, foot, W, foot + 14), fill=CYAN)
     draw.text((margin, foot + 42), "CALL OR TEXT", font=display(32, 700), fill=CYAN)
-    draw.text((margin, foot + 90), "917-346-5309", font=display(96, 800), fill=WHITE)
+    draw.text((margin, foot + 90), "202-525-6184", font=display(96, 800), fill=WHITE)
     draw.text((margin, foot + 198), "Text us for the fastest reply.", font=body(36, 500), fill=(220, 240, 248))
     draw.text((margin, foot + 252), "districtmedicalrentals.com", font=display(92, 700), fill=WHITE)
 

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "site.config.json"
 
 BUSINESS_NAME = "District Medical Rentals"
-PHONE = "+1-917-346-5309"
+PHONE = "+1-202-525-6184"
 THEME_COLOR = "#0b3a66"
 
 

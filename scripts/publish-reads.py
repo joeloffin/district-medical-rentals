@@ -138,7 +138,7 @@ def page_html(day: date, article: dict, related: list[tuple[date, dict]]) -> str
       <img class="footer-logo" src="../images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Medical-grade lift chairs, sit-to-stand lifts, and beds delivered in DC, Maryland, and Virginia.</p>
-      <p><a href="/contact.html?item=lift-recliner">Text 917-346-5309</a></p>
+      <p><a href="/contact.html?item=lift-recliner">Text 202-525-6184</a></p>
       <p class="footer-mail"><a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a> <a href="mailto:rentals@districtmedicalrentals.com">rentals@districtmedicalrentals.com</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>

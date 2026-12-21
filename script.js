@@ -208,7 +208,7 @@
 
   const yesMessage = "Yes, we can deliver to this zip code.";
   const outsideMessage =
-    'Outside our usual area. <a href="sms:+19173465309">Text 917-346-5309</a> and we may still help.';
+    'Outside our usual area. <a href="sms:+12025256184">Text 202-525-6184</a> and we may still help.';
 
   function showZipAnswer(zip) {
     const inRange = deliversTo(zip);
@@ -504,7 +504,7 @@
 
   function openText(body) {
     const link = document.createElement("a");
-    link.href = "sms:+19173465309?&body=" + encodeURIComponent(body);
+    link.href = "sms:+12025256184?&body=" + encodeURIComponent(body);
     document.body.appendChild(link);
     link.click();
     link.remove();
