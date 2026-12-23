@@ -90,10 +90,23 @@ def page_html(day: date, article: dict, related: list[tuple[date, dict]]) -> str
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../styles.css?v=holiday-red" />
   </head>
   <body>
     <header class="site-header">
+      <div class="holiday-banner" role="status">
+        <p>
+          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
+          Happy holidays. Our phone line is currently down.
+          <a href="sms:+19173465309">Text</a>
+          or
+          <a href="tel:+19173465309">call</a>
+          917-346-5309, or email
+          <a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a>
+          for prompt info. We are still reachable during the holidays.
+          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
+        </p>
+      </div>
       <div class="header-inner">
         <a class="brand brand-with-logo" href="/">
           <img class="header-logo" src="../images/logo.webp" alt="" width="72" height="82" />
