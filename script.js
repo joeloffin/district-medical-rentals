@@ -469,6 +469,8 @@
       "How long: " + weeks + " weeks",
       "Need it: " + needLine(),
     ];
+    const sleep = form.querySelector('input[name="sleep_choice"]:checked');
+    if (sleep) lines.push("Sleep in the chair: " + sleep.value);
     const limitations = clean(form.limitations.value);
     if (limitations) lines.push("Limitations: " + limitations);
     return lines.join("\n");
@@ -481,7 +483,9 @@
   }
 
   function refreshSend() {
-    if (sendBtn) sendBtn.disabled = !ready();
+    const canSend = ready();
+    if (sendBtn) sendBtn.disabled = !canSend;
+    form.classList.toggle("is-ready", canSend);
   }
 
   weeksMinus.addEventListener("click", function () {

@@ -57,7 +57,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css?v=sleek-request2" />
+    <link rel="stylesheet" href="styles.css?v=ready-border" />
   </head>
   <body class="no-sticky">
     <header class="site-header">
@@ -157,6 +157,23 @@
           <label for="need-date">How soon do you need the equipment <span class="optional-tag">(optional)</span></label>
           <input id="need-date" name="need_date" type="date" />
         </div>
+        <fieldset class="form-row sleep-choices">
+          <legend>Do you plan on sleeping in the chair? <span class="optional-tag">(optional)</span></legend>
+          <div class="sleep-row">
+            <label class="check-option">
+              <input type="radio" name="sleep_choice" value="Yes" />
+              Yes
+            </label>
+            <label class="check-option">
+              <input type="radio" name="sleep_choice" value="No" />
+              No
+            </label>
+            <label class="check-option">
+              <input type="radio" name="sleep_choice" value="Maybe" />
+              Maybe
+            </label>
+          </div>
+        </fieldset>
         <div class="form-row">
           <label for="limitations">
             Let us know if you have any mobility limitations so we can choose the best chair for you
@@ -219,6 +236,6 @@
       </nav>
     </footer>
 
-    <script src="script.js?v=today-date"></script>
+    <script src="script.js?v=ready-border"></script>
   </body>
 </html>
