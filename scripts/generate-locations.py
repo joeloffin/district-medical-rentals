@@ -160,23 +160,10 @@ def page_html(loc: dict) -> str:
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="../styles.css?v=holiday-red" />
+    <link rel="stylesheet" href="../styles.css?v=phone-771" />
   </head>
   <body>
     <header class="site-header">
-      <div class="holiday-banner" role="status">
-        <p>
-          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
-          Happy holidays. Our phone line is currently down.
-          <a href="sms:+19173465309">Text</a>
-          or
-          <a href="tel:+19173465309">call</a>
-          917-346-5309, or email
-          <a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a>
-          for prompt info. We are still reachable during the holidays.
-          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
-        </p>
-      </div>
       <div class="header-inner">
         <a class="brand" href="/">District Medical Rentals</a>
         <nav class="nav" aria-label="Primary">
@@ -319,7 +306,7 @@ def page_html(loc: dict) -> str:
                 limited mobility. Available for rental delivery in {in_place}.
               </p>
               <div class="product-meta">
-                <p class="product-price"><a href="sms:+12025256184">Text for rates</a></p>
+                <p class="product-price"><a href="sms:+17712184944">Text for rates</a></p>
                 <a class="text-link" href="../rates.html">See rates →</a>
               </div>
             </div>
@@ -351,7 +338,7 @@ def page_html(loc: dict) -> str:
                 recovery. Delivered to homes in {in_place}.
               </p>
               <div class="product-meta">
-                <p class="product-price"><a href="sms:+12025256184">Text for rates</a></p>
+                <p class="product-price"><a href="sms:+17712184944">Text for rates</a></p>
                 <a class="text-link" href="../rates.html">See rates →</a>
               </div>
             </div>
@@ -391,7 +378,7 @@ def page_html(loc: dict) -> str:
                 from a chair, bed, wheelchair, or toilet. Available for rental delivery in {in_place}.
               </p>
               <div class="product-meta">
-                <p class="product-price"><a href="sms:+12025256184">Text for rates</a></p>
+                <p class="product-price"><a href="sms:+17712184944">Text for rates</a></p>
                 <a class="text-link" href="../rates.html">See rates →</a>
               </div>
             </div>
@@ -412,7 +399,7 @@ def page_html(loc: dict) -> str:
             <h3 class="delivery-serving">Also serving Virginia, Maryland &amp; Washington, DC</h3>
             <p class="delivery-outside">
               Outside this area?
-              <a href="sms:+12025256184">Text us at 202-525-6184</a>
+              <a href="sms:+17712184944">Text us at 771-218-4944</a>
               — we may still be able to help.
             </p>
             <p class="delivery-outside">
@@ -431,7 +418,7 @@ def page_html(loc: dict) -> str:
             <summary>Can I rent a lift chair in {in_place}?</summary>
             <p>
               Yes. We deliver medical-grade lift chairs and electronic medical beds to
-              {in_place}. Text 202-525-6184 or book online.
+              {in_place}. Text 771-218-4944 or book online.
             </p>
           </details>
           <details class="faq-item">
@@ -458,7 +445,7 @@ def page_html(loc: dict) -> str:
           <details class="faq-item">
             <summary>What’s your pricing?</summary>
             <p>
-              Text <a href="sms:+12025256184">202-525-6184</a> for weekly rates.
+              Text <a href="sms:+17712184944">771-218-4944</a> for weekly rates.
               Save 10% when you rent two or more items. Rentals of 6 weeks or longer are discounted, and there’s no deposit. See our
               <a href="../rates.html">rates page</a>.
             </p>
@@ -466,7 +453,7 @@ def page_html(loc: dict) -> str:
           <details class="faq-item">
             <summary>How do I book delivery in {short}?</summary>
             <p>
-              Text <a href="sms:+12025256184">202-525-6184</a> or use our
+              Text <a href="sms:+17712184944">771-218-4944</a> or use our
               <a href="../contact.html">contact form</a>. We’ll confirm what you need and your
               drop-off details.
             </p>
@@ -478,7 +465,7 @@ def page_html(loc: dict) -> str:
         <h2 id="cta-heading">Recover comfortably at home in {short}</h2>
         <p>
           Book your lift chair or medical bed today, or text
-          <a href="sms:+12025256184">202-525-6184</a>.
+          <a href="sms:+17712184944">771-218-4944</a>.
         </p>
         <a class="btn btn-primary" href="../contact.html">Book Now</a>
       </section>
@@ -488,7 +475,7 @@ def page_html(loc: dict) -> str:
       <img class="footer-logo" src="../images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Lift chair rental in {in_place} — delivered for home recovery.</p>
-      <p><a href="/contact.html?item=lift-recliner">Text 202-525-6184</a></p>
+      <p><a href="/contact.html?item=lift-recliner">Text 771-218-4944</a></p>
       <p class="footer-mail"><a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a> <a href="mailto:rentals@districtmedicalrentals.com">rentals@districtmedicalrentals.com</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
@@ -590,23 +577,10 @@ def locations_index_html(locations: list[dict]) -> str:
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css?v=holiday-red" />
+    <link rel="stylesheet" href="styles.css?v=phone-771" />
   </head>
   <body>
     <header class="site-header">
-      <div class="holiday-banner" role="status">
-        <p>
-          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
-          Happy holidays. Our phone line is currently down.
-          <a href="sms:+19173465309">Text</a>
-          or
-          <a href="tel:+19173465309">call</a>
-          917-346-5309, or email
-          <a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a>
-          for prompt info. We are still reachable during the holidays.
-          <span class="holiday-banner-mark" aria-hidden="true">❄</span>
-        </p>
-      </div>
       <div class="header-inner">
         <a class="brand brand-with-logo" href="/">
           <img class="header-logo" src="images/logo.webp" alt="" width="72" height="82" />
@@ -656,7 +630,7 @@ def locations_index_html(locations: list[dict]) -> str:
       <img class="footer-logo" src="images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Medical-grade lift chairs, sit-to-stand lifts, and beds delivered in DC, Maryland, and Virginia.</p>
-      <p><a href="/contact.html?item=lift-recliner">Text 202-525-6184</a></p>
+      <p><a href="/contact.html?item=lift-recliner">Text 771-218-4944</a></p>
       <p class="footer-mail"><a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a> <a href="mailto:rentals@districtmedicalrentals.com">rentals@districtmedicalrentals.com</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
