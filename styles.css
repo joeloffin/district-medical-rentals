@@ -2770,12 +2770,8 @@ label.field-hint {
   gap: 0.35rem;
 }
 
-.inventory-thumbs-6 {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-}
-
-.inventory-thumbs-3 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+.inventory-thumbs-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .inventory-thumb {
