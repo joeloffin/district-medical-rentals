@@ -437,8 +437,17 @@
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
   }
 
+  function phoneOk(value) {
+    return (value.match(/\d/g) || []).length >= 10;
+  }
+
   function ready() {
-    return clean(form.name.value) && emailOk(clean(form.email.value)) && clean(form.zip.value);
+    return (
+      clean(form.name.value) &&
+      phoneOk(clean(form.phone.value)) &&
+      emailOk(clean(form.email.value)) &&
+      clean(form.zip.value)
+    );
   }
 
   function equipmentLine() {
@@ -464,6 +473,7 @@
   function messageBody() {
     const lines = [
       "Hi, this is " + clean(form.name.value) + " in " + clean(form.zip.value) + ".",
+      "Phone: " + clean(form.phone.value),
       "Email: " + clean(form.email.value),
       "Equipment: " + equipmentLine(),
       "How long: " + weeks + " weeks",
@@ -520,7 +530,7 @@
 
     if (!ready()) {
       status.classList.add("is-error");
-      status.textContent = "Please add your name, email, and zip code.";
+      status.textContent = "Please add your name, phone number, email, and zip code.";
       refreshSend();
       return;
     }

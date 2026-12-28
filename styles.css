@@ -2774,6 +2774,10 @@ label.field-hint {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.inventory-thumbs-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .inventory-thumb {
   display: block;
   padding: 0.15rem;
@@ -2836,6 +2840,10 @@ label.field-hint {
 .inventory-desc {
   margin: 0;
   color: var(--text-muted);
+}
+
+.inventory-desc + .inventory-desc {
+  margin-top: 0.7rem;
 }
 
 .feature-list {
