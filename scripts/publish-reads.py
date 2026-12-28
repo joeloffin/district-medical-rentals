@@ -90,7 +90,7 @@ def page_html(day: date, article: dict, related: list[tuple[date, dict]]) -> str
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="../styles.css?v=phone-771" />
+    <link rel="stylesheet" href="../styles.css?v=phone-202" />
   </head>
   <body>
     <header class="site-header">
@@ -138,7 +138,7 @@ def page_html(day: date, article: dict, related: list[tuple[date, dict]]) -> str
       <img class="footer-logo" src="../images/logo.webp" alt="District Medical Rentals logo" width="120" height="136" />
       <p class="footer-brand">District Medical Rentals LLC</p>
       <p>Medical-grade lift chairs, sit-to-stand lifts, and beds delivered in DC, Maryland, and Virginia.</p>
-      <p><a href="/contact.html?item=lift-recliner">Text 771-218-4944</a></p>
+      <p><a href="/contact.html?item=lift-recliner">Text 202-525-6184</a></p>
       <p class="footer-mail"><a href="mailto:info@districtmedicalrentals.com">info@districtmedicalrentals.com</a> <a href="mailto:rentals@districtmedicalrentals.com">rentals@districtmedicalrentals.com</a></p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/">Home</a>
