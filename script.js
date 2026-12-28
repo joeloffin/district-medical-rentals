@@ -417,9 +417,17 @@
   form.setAttribute("method", "post");
   form.method = "post";
 
-  const item = new URLSearchParams(window.location.search).get("item");
+  const params = new URLSearchParams(window.location.search);
+  const item = params.get("item");
   if (item === "patient-lift" && equipmentBoxes[1]) equipmentBoxes[1].checked = true;
   if (item === "bed" && equipmentBoxes[2]) equipmentBoxes[2].checked = true;
+
+  const chairNotes = {
+    brown: 'would like to book "Brown Power Lift Recliner"',
+    red: 'would like to book "Red Power Lift Recliner"',
+  };
+  const chair = params.get("chair");
+  if (chairNotes[chair] && form.limitations) form.limitations.value = chairNotes[chair];
 
   const today = new Date();
   const todayValue = [
@@ -482,7 +490,7 @@
     const sleep = form.querySelector('input[name="sleep_choice"]:checked');
     if (sleep) lines.push("Sleep in the chair: " + sleep.value);
     const limitations = clean(form.limitations.value);
-    if (limitations) lines.push("Limitations: " + limitations);
+    if (limitations) lines.push("Notes: " + limitations);
     return lines.join("\n");
   }
 
