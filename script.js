@@ -425,6 +425,7 @@
   const chairNotes = {
     brown: 'would like to book "Brown Power Lift Recliner"',
     red: 'would like to book "Red Power Lift Recliner"',
+    "light-grey": 'would like to book "Light Grey Triple Motor Lift Chair"',
   };
   const chair = params.get("chair");
   if (chairNotes[chair] && form.limitations) form.limitations.value = chairNotes[chair];

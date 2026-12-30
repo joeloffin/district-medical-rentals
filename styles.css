@@ -2785,6 +2785,10 @@ label.field-hint {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.inventory-thumbs-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .inventory-thumbs-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
