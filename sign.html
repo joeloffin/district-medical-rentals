@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign rental agreement | District Medical Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --blue-dark: #0b3a66;
+      --blue-deep: #072a4b;
+      --blue-bright: #3dbdec;
+      --blue-ink: #1287b4;
+      --blue-light: #c8effb;
+      --blue-soft: #eef8fd;
+      --surface: #f5f9fc;
+      --white: #ffffff;
+      --text: #0a2744;
+      --text-muted: #48627a;
+      --line: rgba(11, 58, 102, 0.1);
+      --shadow-sm: 0 1px 2px rgba(11, 58, 102, 0.05), 0 4px 14px rgba(11, 58, 102, 0.06);
+      --font-body: "DM Sans", "Segoe UI", sans-serif;
+      --font-display: "Sora", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: var(--blue-ink); }
+    :focus-visible { outline: 3px solid rgba(61, 189, 236, 0.55); outline-offset: 2px; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 3px solid var(--blue-bright);
+      box-shadow: 0 2px 18px rgba(11, 58, 102, 0.06);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem 0.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1rem, 2.6vw, 1.3rem);
+      color: var(--blue-dark);
+      text-decoration: none;
+      letter-spacing: -0.035em;
+      line-height: 1.15;
+      text-align: center;
+    }
+    .nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      text-decoration: none;
+      color: var(--blue-dark);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+    }
+    .nav a:hover, .nav a:focus-visible {
+      background: var(--blue-soft);
+      color: var(--blue-ink);
+    }
+
+    .sign-page {
+      width: min(720px, 100%);
+      margin: 0 auto;
+      padding: 16px 12px 40px;
+      overflow-x: hidden;
+    }
+    .sign-doc {
+      background: var(--white);
+      border: 1px solid var(--blue-light);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sign-doc-hero {
+      background: var(--blue-deep);
+      border-bottom: 5px solid var(--blue-bright);
+      padding: 18px 16px 14px;
+      text-align: center;
+    }
+    .sign-doc-hero img {
+      width: 86px;
+      height: auto;
+      margin: 0 auto;
+    }
+    .sign-doc-body {
+      padding: 22px 18px 20px;
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+    .sign-doc-body h1 {
+      margin: 0 0 14px;
+      color: var(--blue-dark);
+      font-family: var(--font-display);
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      text-align: center;
+    }
+    .sign-doc-intro, .sign-section p { margin: 0; color: var(--text); }
+    .sign-summary, .sign-signatures {
+      margin: 18px 0;
+      padding: 14px;
+      border: 1px solid var(--blue-light);
+      border-radius: 12px;
+      background: var(--blue-soft);
+    }
+    .sign-signatures { background: var(--surface); }
+    .sign-summary h2, .sign-signatures h2 {
+      margin: 0 0 12px;
+      color: var(--blue-dark);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .sign-summary dl, .sign-signatures dl { margin: 0; display: grid; gap: 10px; }
+    .sign-summary dl div, .sign-signatures dl div { display: grid; gap: 2px; }
+    .sign-summary dt, .sign-signatures dt {
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 650;
+    }
+    .sign-summary dd, .sign-signatures dd { margin: 0; color: var(--text); font-size: 15px; }
+    .sign-charges { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--blue-light); }
+    .sign-charge { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; }
+    .sign-charge div { display: grid; gap: 2px; min-width: 0; }
+    .sign-charge span, .sign-charge strong { color: var(--text); }
+    .sign-charge div span { color: var(--text-muted); font-size: 13px; }
+    .sign-charge-head {
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .sign-charge-total { border-top: 1px solid var(--blue-light); color: var(--blue-dark); font-size: 16px; }
+    .sign-section { margin: 14px 0 0; }
+    .sign-section h2 { margin: 0 0 6px; color: var(--blue-dark); font-size: 16px; line-height: 1.3; }
+    .sign-section.major h2 { margin-top: 8px; font-size: 17px; }
+    .sign-form {
+      background: var(--white);
+      border: 2px solid var(--blue-dark);
+      border-radius: 16px;
+      padding: 18px;
+      display: grid;
+      gap: 10px;
+    }
+    .sign-form h2 { margin: 0; color: var(--blue-dark); font-family: var(--font-display); }
+    .sign-required {
+      display: inline-block;
+      margin-left: 6px;
+      color: #8a3b32;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .sign-filled {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+    }
+    .sign-filled span {
+      display: block;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 650;
+    }
+    label { display: grid; gap: 6px; font-size: 12px; font-weight: 600; color: #37352f; }
+    input, textarea {
+      width: 100%;
+      border: 1px solid #d9d9d4;
+      background: #ffffff;
+      color: var(--text);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    textarea { min-height: 88px; resize: vertical; }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--blue-dark);
+      box-shadow: 0 0 0 3px rgba(11, 58, 102, 0.12);
+    }
+    .sign-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .sign-typed, .sign-canvas {
+      display: block;
+      width: 100%;
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    .sign-typed { height: 120px; border: 1px dashed var(--blue-light); }
+    .sign-canvas {
+      height: 160px;
+      touch-action: none;
+      border: 1px solid #d9d9d4;
+      background: #ffffff;
+      margin-bottom: 8px;
+    }
+    .choice {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .choice input[type="checkbox"] {
+      appearance: none;
+      width: 18px;
+      min-width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      border: 1px solid #b9c0c7;
+      border-radius: 4px;
+      background: #ffffff;
+      display: inline-grid;
+      place-content: center;
+      padding: 0;
+    }
+    .choice input[type="checkbox"]:checked { background: var(--blue-deep); border-color: var(--blue-deep); }
+    .choice input[type="checkbox"]:checked::after {
+      content: "✓";
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      border-radius: 8px;
+      padding: 0 14px;
+      background: var(--blue-deep);
+      border: 1px solid var(--blue-deep);
+      color: #ffffff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--blue-dark); border-color: var(--blue-dark); color: #ffffff; text-decoration: none; }
+    .btn.secondary { background: #ffffff; border: 1px solid #d9d9d4; color: #191919; font-weight: 600; }
+    .btn.secondary:hover { background: #f1f1ef; border-color: #c8c8c4; color: #191919; }
+    .btn.block { width: 100%; }
+    .btn:disabled { opacity: 0.55; }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card h2 { font-size: 18px; margin: 0 0 8px; color: var(--blue-dark); font-family: var(--font-display); }
+    .muted { color: var(--text-muted); }
+    .small { font-size: 12px; line-height: 1.5; }
+    .error {
+      background: #fdf6f5;
+      color: #8a3b32;
+      border: 1px solid #ead2ce;
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .site-footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      padding: 8px 16px 28px;
+    }
+    @media (min-width: 640px) {
+      .sign-page { padding: 24px 16px 48px; }
+      .sign-doc-body { padding: 28px 28px 24px; }
+      .sign-summary dl div, .sign-signatures dl div {
+        grid-template-columns: 150px minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://districtmedicalrentals.com/">District Medical Rentals</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="https://districtmedicalrentals.com/">Home</a>
+        <a href="https://districtmedicalrentals.com/about.html">About</a>
+        <a href="https://districtmedicalrentals.com/rates.html">Rates</a>
+        <a href="https://districtmedicalrentals.com/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sign-page" id="app">
+    <p class="muted" id="loading">Loading agreement…</p>
+  </main>
+
+  <footer class="site-footer">
+    District Medical Rentals · Text 202-525-6184
+  </footer>
+
+  <script>
+    const DASHBOARD_API = "https://dmr-rental-dashboard-git-cursor-built-in-esign-dmr18.vercel.app";
+
+    const TYPED_SIGNATURE_CANVAS = {
+      width: 640,
+      height: 180,
+      padding: 24,
+      maxSize: 64,
+      minSize: 18,
+      floorSize: 10,
+      baseline: 110,
+      color: "#0a2744",
+      fontFamily: "'Segoe Script', 'Brush Script MT', cursive",
+    };
+
+    const state = {
+      token: new URLSearchParams(location.search).get("t") || "",
+      view: null,
+      error: "",
+      busy: false,
+      signerName: "",
+      phone: "",
+      deliveryAddress: "",
+      mode: "typed",
+      consent: false,
+      drawn: false,
+    };
+
+    const drawing = { active: false };
+
+    function apiUrl(path) {
+      return DASHBOARD_API.replace(/\/$/, "") + path;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      }[ch]));
+    }
+
+    function fitTypedSignatureSize(text, measure) {
+      const maxWidth = Math.max(1, TYPED_SIGNATURE_CANVAS.width - TYPED_SIGNATURE_CANVAS.padding * 2);
+      let size = TYPED_SIGNATURE_CANVAS.maxSize;
+      while (size > TYPED_SIGNATURE_CANVAS.minSize && measure(size) > maxWidth) size -= 1;
+      while (size > TYPED_SIGNATURE_CANVAS.floorSize && measure(size) > maxWidth) size -= 1;
+      return size;
+    }
+
+    function drawTypedSignature(canvas, name) {
+      const context = canvas.getContext("2d");
+      if (!context) return;
+      canvas.width = TYPED_SIGNATURE_CANVAS.width;
+      canvas.height = TYPED_SIGNATURE_CANVAS.height;
+      context.clearRect(0, 0, canvas.width, canvas.height);
+      const text = name.trim() || "Your name";
+      const size = fitTypedSignatureSize(text, (fontSize) => {
+        context.font = fontSize + "px " + TYPED_SIGNATURE_CANVAS.fontFamily;
+        return context.measureText(text).width;
+      });
+      context.fillStyle = TYPED_SIGNATURE_CANVAS.color;
+      context.font = size + "px " + TYPED_SIGNATURE_CANVAS.fontFamily;
+      context.textBaseline = "alphabetic";
+      context.fillText(text, TYPED_SIGNATURE_CANVAS.padding, TYPED_SIGNATURE_CANVAS.baseline);
+    }
+
+    function typedSignaturePng(name) {
+      const canvas = document.createElement("canvas");
+      drawTypedSignature(canvas, name);
+      return canvas.toDataURL("image/png");
+    }
+
+    function isMajorHeading(heading) {
+      return /^\d+\.\s/.test(heading);
+    }
+
+    function agreementHtml(documentData) {
+      const summary = documentData.summary.map((row) =>
+        "<div><dt>" + escapeHtml(row.label) + "</dt><dd>" + escapeHtml(row.value || " ") + "</dd></div>"
+      ).join("");
+      const charges = documentData.charges.map((row) =>
+        "<div class=\"sign-charge\"><div><strong>" + escapeHtml(row.name) + "</strong>" +
+        (row.detail ? "<span>" + escapeHtml(row.detail) + "</span>" : "") +
+        "</div><span>" + escapeHtml(row.amount) + "</span></div>"
+      ).join("");
+      const sections = documentData.sections.map((section) =>
+        "<section class=\"" + (isMajorHeading(section.heading) ? "sign-section major" : "sign-section") + "\">" +
+        "<h2>" + escapeHtml(section.heading) + "</h2>" +
+        (section.body ? "<p>" + escapeHtml(section.body) + "</p>" : "") +
+        "</section>"
+      ).join("");
+      const signatures = documentData.signatures.map((row) =>
+        "<div><dt>" + escapeHtml(row.label) + "</dt><dd>" + escapeHtml(row.value || " ") + "</dd></div>"
+      ).join("");
+      return (
+        "<article class=\"sign-doc\">" +
+          "<header class=\"sign-doc-hero\">" +
+            "<img src=\"" + escapeHtml(apiUrl("/api/brand/logo")) + "\" alt=\"District Medical Rentals\" width=\"86\" height=\"94\" />" +
+          "</header>" +
+          "<div class=\"sign-doc-body\">" +
+            "<h1>" + escapeHtml(documentData.title) + "</h1>" +
+            "<p class=\"sign-doc-intro\">" + escapeHtml(documentData.intro) + "</p>" +
+            "<section class=\"sign-summary\"><h2>Rental summary</h2><dl>" + summary + "</dl>" +
+              "<div class=\"sign-charges\">" +
+                "<div class=\"sign-charge sign-charge-head\"><span>Equipment</span><span>Amount</span></div>" +
+                charges +
+                "<div class=\"sign-charge sign-charge-total\"><strong>Total</strong><strong>" + escapeHtml(documentData.total) + "</strong></div>" +
+              "</div>" +
+            "</section>" +
+            sections +
+            "<section class=\"sign-signatures\"><h2>Renter signatures</h2><dl>" + signatures + "</dl></section>" +
+          "</div>" +
+        "</article>"
+      );
+    }
+
+    function downloadHref(view) {
+      if (!view || !view.downloadPath) return "";
+      if (/^https?:\/\//.test(view.downloadPath)) return view.downloadPath;
+      return apiUrl(view.downloadPath);
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      const view = state.view;
+      const closed = view && (view.state === "expired" || view.state === "voided" || view.state === "missing");
+      let html = "";
+      if (state.error) html += "<p class=\"error\">" + escapeHtml(state.error) + "</p>";
+
+      if (view && view.state === "signed") {
+        html += "<section class=\"card\"><h2>Already signed</h2><p>This agreement was signed" +
+          (view.signedAt ? " on " + escapeHtml(new Date(view.signedAt).toLocaleString()) : "") +
+          ".</p>" +
+          (view.downloadPath ? "<a class=\"btn block\" href=\"" + escapeHtml(downloadHref(view)) + "\">Download signed agreement</a>" : "") +
+          "</section>";
+      } else if (view && view.state === "expired") {
+        html += "<section class=\"card\"><h2>Link expired</h2><p>This signing link has expired. Ask District Medical Rentals to send a new one.</p></section>";
+      } else if (view && view.state === "voided") {
+        html += "<section class=\"card\"><h2>Link voided</h2><p>This signing link is no longer valid.</p></section>";
+      } else if (view && view.state === "open" && view.agreementDocument) {
+        html += agreementHtml(view.agreementDocument);
+        html += "<section class=\"sign-form\">";
+        html += "<h2>Sign this agreement</h2>";
+        html += "<p class=\"small muted\">Complete the fields below, then sign. Required fields are marked.</p>";
+        if (view.needsPhone) {
+          html += "<label>Phone <span class=\"sign-required\">Required</span><input id=\"phone\" value=\"" + escapeHtml(state.phone) + "\" inputmode=\"tel\" autocomplete=\"tel\" required /></label>";
+        } else {
+          html += "<p class=\"sign-filled\"><span>Phone</span>" + escapeHtml(view.phone) + "</p>";
+        }
+        if (view.needsAddress) {
+          html += "<label>Delivery address <span class=\"sign-required\">Required</span><textarea id=\"address\" required>" + escapeHtml(state.deliveryAddress) + "</textarea></label>";
+        } else {
+          html += "<p class=\"sign-filled\"><span>Delivery address</span>" + escapeHtml(view.deliveryAddress) + "</p>";
+        }
+        html += "<label>Full name <span class=\"sign-required\">Required</span><input id=\"signerName\" value=\"" + escapeHtml(state.signerName) + "\" autocomplete=\"name\" required /></label>";
+        html += "<div class=\"sign-modes\">";
+        html += "<button type=\"button\" class=\"btn" + (state.mode === "typed" ? "" : " secondary") + "\" id=\"modeTyped\">Type signature</button>";
+        html += "<button type=\"button\" class=\"btn" + (state.mode === "drawn" ? "" : " secondary") + "\" id=\"modeDrawn\">Draw signature</button>";
+        html += "</div>";
+        if (state.mode === "typed") {
+          html += "<canvas id=\"typedCanvas\" class=\"sign-typed\" width=\"640\" height=\"180\" aria-label=\"Typed signature preview\"></canvas>";
+        } else {
+          html += "<div><canvas id=\"drawCanvas\" class=\"sign-canvas\" width=\"640\" height=\"180\"></canvas>";
+          html += "<button type=\"button\" class=\"btn secondary\" id=\"clearSignature\">Clear signature</button></div>";
+        }
+        html += "<label class=\"choice\"><input id=\"consent\" type=\"checkbox\"" + (state.consent ? " checked" : "") + " /> I agree to sign electronically</label>";
+        html += "<button class=\"btn block\" id=\"signButton\"" + (state.busy ? " disabled" : "") + ">" + (state.busy ? "Signing…" : "Sign") + "</button>";
+        html += "</section>";
+      } else if (!view && !state.error && !closed) {
+        html += "<p class=\"muted\">Loading agreement…</p>";
+      }
+
+      app.innerHTML = html;
+      bindForm();
+    }
+
+    function bindForm() {
+      const phone = document.getElementById("phone");
+      const address = document.getElementById("address");
+      const signerName = document.getElementById("signerName");
+      const consent = document.getElementById("consent");
+      const typedCanvas = document.getElementById("typedCanvas");
+      const drawCanvas = document.getElementById("drawCanvas");
+      if (phone) phone.addEventListener("input", () => { state.phone = phone.value; });
+      if (address) address.addEventListener("input", () => { state.deliveryAddress = address.value; });
+      if (signerName) signerName.addEventListener("input", () => {
+        state.signerName = signerName.value;
+        if (typedCanvas) drawTypedSignature(typedCanvas, state.signerName);
+      });
+      if (consent) consent.addEventListener("change", () => { state.consent = consent.checked; });
+      const modeTyped = document.getElementById("modeTyped");
+      const modeDrawn = document.getElementById("modeDrawn");
+      if (modeTyped) modeTyped.addEventListener("click", () => { state.mode = "typed"; state.drawn = false; render(); });
+      if (modeDrawn) modeDrawn.addEventListener("click", () => { state.mode = "drawn"; state.drawn = false; render(); });
+      if (typedCanvas) drawTypedSignature(typedCanvas, state.signerName);
+      if (drawCanvas) bindDrawCanvas(drawCanvas);
+      const clearSignature = document.getElementById("clearSignature");
+      if (clearSignature) clearSignature.addEventListener("click", () => {
+        const canvas = document.getElementById("drawCanvas");
+        const context = canvas && canvas.getContext("2d");
+        if (!canvas || !context) return;
+        context.clearRect(0, 0, canvas.width, canvas.height);
+        state.drawn = false;
+      });
+      const signButton = document.getElementById("signButton");
+      if (signButton) signButton.addEventListener("click", () => { void submit(); });
+    }
+
+    function canvasPoint(canvas, event) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: ((event.clientX - rect.left) / rect.width) * canvas.width,
+        y: ((event.clientY - rect.top) / rect.height) * canvas.height,
+      };
+    }
+
+    function bindDrawCanvas(canvas) {
+      const context = canvas.getContext("2d");
+      if (!context) return;
+      context.clearRect(0, 0, canvas.width, canvas.height);
+      canvas.addEventListener("pointerdown", (event) => {
+        drawing.active = true;
+        canvas.setPointerCapture(event.pointerId);
+        const point = canvasPoint(canvas, event);
+        context.strokeStyle = "#0a2744";
+        context.lineWidth = 3;
+        context.lineCap = "round";
+        context.beginPath();
+        context.moveTo(point.x, point.y);
+      });
+      canvas.addEventListener("pointermove", (event) => {
+        if (!drawing.active) return;
+        const point = canvasPoint(canvas, event);
+        context.lineTo(point.x, point.y);
+        context.stroke();
+        state.drawn = true;
+      });
+      const endDraw = () => { drawing.active = false; };
+      canvas.addEventListener("pointerup", endDraw);
+      canvas.addEventListener("pointerleave", endDraw);
+    }
+
+    async function submit() {
+      const drawCanvas = document.getElementById("drawCanvas");
+      const signaturePng = state.mode === "drawn"
+        ? (drawCanvas ? drawCanvas.toDataURL("image/png") : "")
+        : typedSignaturePng(state.signerName.trim());
+      const drawn = state.drawn;
+      state.busy = true;
+      state.error = "";
+      const signButton = document.getElementById("signButton");
+      if (signButton) {
+        signButton.disabled = true;
+        signButton.textContent = "Signing…";
+      }
+      try {
+        if (state.mode === "drawn" && !drawn) throw new Error("Draw your signature.");
+        const response = await fetch(apiUrl("/api/sign/" + encodeURIComponent(state.token)), {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            signerName: state.signerName,
+            phone: state.phone,
+            deliveryAddress: state.deliveryAddress,
+            signaturePng: signaturePng,
+            signatureKind: state.mode,
+            consent: state.consent,
+          }),
+        });
+        const body = await response.json();
+        if (!response.ok || !body.view) throw new Error(body.error || "Could not sign the agreement.");
+        state.view = body.view;
+        state.busy = false;
+        render();
+      } catch (err) {
+        state.busy = false;
+        state.error = err instanceof Error ? err.message : "Could not sign the agreement.";
+        const app = document.getElementById("app");
+        const existing = app.querySelector(".error");
+        if (existing) existing.textContent = state.error;
+        else app.insertAdjacentHTML("afterbegin", "<p class=\"error\">" + escapeHtml(state.error) + "</p>");
+        if (signButton) {
+          signButton.disabled = false;
+          signButton.textContent = "Sign";
+        }
+      }
+    }
+
+    async function load() {
+      if (!state.token) {
+        state.error = "This signing link is not valid.";
+        render();
+        return;
+      }
+      try {
+        const response = await fetch(apiUrl("/api/sign/" + encodeURIComponent(state.token)));
+        const body = await response.json();
+        if (!response.ok || !body.view) throw new Error(body.error || "This signing link is not valid.");
+        state.view = body.view;
+        state.signerName = body.view.renterName || "";
+        state.phone = body.view.phone || "";
+        state.deliveryAddress = body.view.deliveryAddress || "";
+      } catch (err) {
+        state.error = err instanceof Error ? err.message : "This signing link is not valid.";
+      }
+      render();
+    }
+
+    load();
+  </script>
+</body>
+</html>
