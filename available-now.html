@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Chairs available now | District Medical Rentals</title>
+    <title>Equipment available now | District Medical Rentals</title>
     <meta
       name="description"
-      content="Choose from the lift chairs available now and text District Medical Rentals the chair you want to rent."
+      content="Choose from the lift chairs, medical beds, and patient lifts available now and text District Medical Rentals the item you want to rent."
     />
     <meta name="robots" content="noindex,nofollow" />
     <link rel="canonical" href="https://districtmedicalrentals.com/available-now.html" />
@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="https://districtmedicalrentals.com/images/favicon-192.png" />
     <link rel="icon" href="https://districtmedicalrentals.com/favicon.ico" sizes="48x48" />
     <link rel="apple-touch-icon" href="https://districtmedicalrentals.com/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css?v=light-grey-front" />
+    <link rel="stylesheet" href="styles.css?v=sara-3000" />
   </head>
   <body>
     <header class="site-header">
@@ -40,23 +40,29 @@
 
     <main id="main" class="page page-centered inventory-page">
       <header class="page-header">
-        <h1>Available lift chairs</h1>
-        <p>Power lift recliners available for rent</p>
-        <p>Comfortable lift chairs to make sitting, standing, and recovering at home easier.</p>
-        <p>All chairs are cleaned, inspected, and checked before each rental. Browse what's available now.</p>
+        <h1>Available now</h1>
+        <p>Lift chairs, medical beds, and patient lifts available for rent</p>
+        <p>Choose chairs, beds, or lifts to see what is ready for delivery.</p>
+        <p>All equipment is cleaned, inspected, and checked before each rental. Browse what's available now.</p>
         <p>
           Looking for something specific? Our inventory changes regularly. Text us at 202-525-6184 to
           ask about current or upcoming availability.
         </p>
       </header>
 
-      <section class="inventory-list" aria-labelledby="chairs-heading">
+      <div class="inventory-filter" role="group" aria-label="Show equipment type">
+        <button class="inventory-filter-btn is-current" type="button" data-show="chairs" aria-pressed="true">Chairs</button>
+        <button class="inventory-filter-btn" type="button" data-show="beds" aria-pressed="false">Beds</button>
+        <button class="inventory-filter-btn" type="button" data-show="lifts" aria-pressed="false">Lifts</button>
+      </div>
+
+      <section class="inventory-list" aria-labelledby="inventory-heading">
         <div class="inventory-list-head">
-          <h2 id="chairs-heading">Available chairs</h2>
+          <h2 id="inventory-heading">Available chairs</h2>
         </div>
 
         <div class="inventory-grid">
-          <article class="inventory-card">
+          <article class="inventory-card" data-kind="chairs">
             <div class="inventory-gallery">
               <img
                 class="inventory-photo"
@@ -133,7 +139,7 @@
             </div>
           </article>
 
-          <article class="inventory-card">
+          <article class="inventory-card" data-kind="chairs">
             <div class="inventory-gallery">
               <img
                 class="inventory-photo"
@@ -201,7 +207,7 @@
             </div>
           </article>
 
-          <article class="inventory-card">
+          <article class="inventory-card" data-kind="chairs">
             <div class="inventory-gallery">
               <img
                 class="inventory-photo"
@@ -269,7 +275,7 @@
             </div>
           </article>
 
-          <article class="inventory-card">
+          <article class="inventory-card" data-kind="chairs">
             <div class="inventory-gallery">
               <img
                 class="inventory-photo"
@@ -338,7 +344,7 @@
             </div>
           </article>
 
-          <article class="inventory-card">
+          <article class="inventory-card" data-kind="chairs">
             <div class="inventory-gallery">
               <img
                 class="inventory-photo"
@@ -403,6 +409,207 @@
               <a class="btn btn-primary btn-block" href="contact.html?item=lift-recliner&amp;chair=blue">Text us about this chair</a>
             </div>
           </article>
+
+          <article class="inventory-card" data-kind="beds" hidden>
+            <div class="inventory-gallery">
+              <img
+                class="inventory-photo"
+                id="invacare-photo"
+                src="images/available-invacare-full-electric-raised.webp"
+                alt="Invacare fully electric hospital bed with the mattress raised at the head and knees"
+                width="1024"
+                height="1024"
+              />
+              <div class="inventory-thumbs inventory-thumbs-2" role="list">
+                <button class="inventory-thumb is-current" type="button" data-src="images/available-invacare-full-electric-raised.webp" data-alt="Invacare fully electric hospital bed with the mattress raised at the head and knees">
+                  <img src="images/available-invacare-full-electric-raised.webp" alt="" width="1024" height="1024" />
+                </button>
+                <button class="inventory-thumb" type="button" data-src="images/available-invacare-full-electric-frame.webp" data-alt="Invacare fully electric hospital bed frame with the head and knees raised and the remote hanging at the side">
+                  <img src="images/available-invacare-full-electric-frame.webp" alt="" width="1024" height="1024" />
+                </button>
+              </div>
+            </div>
+            <div class="inventory-body">
+              <p class="inventory-kicker">Available now</p>
+              <h3>Invacare Fully Electric Hospital Bed</h3>
+              <p class="inventory-desc">
+                A fully electric hospital bed. The remote raises and lowers the upper body, the
+                knees, and the bed height.
+              </p>
+              <p class="inventory-desc">
+                The bed height adjusts from 15 inches to 23 inches. The sleep surface is 36 inches
+                by 80 inches, and the weight capacity is 450 lbs. A foam mattress and half-length
+                side rails are included, and the casters lock in place.
+              </p>
+
+              <ul class="feature-list">
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Remote raises/lowers the upper/lower body</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Remote raises/lowers bed height</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-no">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Manual crank for bed height</span>
+                  <span class="visually-hidden">Does not have this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Half-length side rails</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Mattress included</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+              </ul>
+
+              <a class="btn btn-primary btn-block" href="contact.html?item=bed&amp;bed=invacare">Text us about this bed</a>
+            </div>
+          </article>
+
+          <article class="inventory-card" data-kind="beds" hidden>
+            <div class="inventory-gallery">
+              <img
+                class="inventory-photo"
+                id="medline-photo"
+                src="images/available-medline-semi-electric-raised.webp"
+                alt="Medline semi-electric hospital bed with the mattress raised at the head and knees"
+                width="1024"
+                height="1024"
+              />
+              <div class="inventory-thumbs inventory-thumbs-2" role="list">
+                <button class="inventory-thumb is-current" type="button" data-src="images/available-medline-semi-electric-raised.webp" data-alt="Medline semi-electric hospital bed with the mattress raised at the head and knees">
+                  <img src="images/available-medline-semi-electric-raised.webp" alt="" width="1024" height="1024" />
+                </button>
+                <button class="inventory-thumb" type="button" data-src="images/available-medline-semi-electric-frame.webp" data-alt="Medline semi-electric hospital bed frame with the head raised and the hand crank at the foot">
+                  <img src="images/available-medline-semi-electric-frame.webp" alt="" width="1024" height="1024" />
+                </button>
+              </div>
+            </div>
+            <div class="inventory-body">
+              <p class="inventory-kicker">Available now</p>
+              <h3>Medline Semi Electric Hospital Bed</h3>
+              <p class="inventory-desc">
+                A semi-electric hospital bed. The remote raises and lowers the head and the foot.
+                Bed height adjusts with a manual hand crank at the foot of the bed.
+              </p>
+              <p class="inventory-desc">
+                The sleep surface is 36 inches by 80 inches, and the weight capacity is 450 lbs. A
+                foam mattress and bed rails are included. The remote uses large buttons.
+              </p>
+
+              <ul class="feature-list">
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Remote raises/lowers the upper/lower body</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-no">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Remote raises/lowers bed height</span>
+                  <span class="visually-hidden">Does not have this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Manual crank for bed height</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Bed rails</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Mattress included</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+              </ul>
+
+              <a class="btn btn-primary btn-block" href="contact.html?item=bed&amp;bed=medline">Text us about this bed</a>
+            </div>
+          </article>
+
+          <article class="inventory-card" data-kind="lifts" hidden>
+            <div class="inventory-gallery">
+              <img
+                class="inventory-photo"
+                src="images/available-arjo-sara-3000.webp"
+                alt="Arjo Sara 3000 sit-to-stand power patient lift with the standing sling attached"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <div class="inventory-body">
+              <p class="inventory-kicker">Available now</p>
+              <h3>Arjo Sara 3000 Sit-to-Stand Power Patient Lift</h3>
+              <p class="inventory-desc">
+                A powered sit-to-stand lift for someone who can take part in supported standing.
+              </p>
+              <p class="inventory-desc">
+                It helps with transfers between a bed, chair, and wheelchair. The lift is battery
+                powered, so the caregiver does not pump a manual lift. A standing sling, battery,
+                and charger are included. The weight capacity is 440 lbs.
+              </p>
+
+              <ul class="feature-list">
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Powered sit-to-stand lift</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Standing sling included</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Battery included</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Charger included</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">For someone who can help with standing</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Transfers between bed, chair, and wheelchair</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-yes">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Weight capacity 440 lbs</span>
+                  <span class="visually-hidden">Has this feature</span>
+                </li>
+                <li class="feature is-no">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Manual pump / caregiver-powered lift</span>
+                  <span class="visually-hidden">Does not have this feature</span>
+                </li>
+                <li class="feature is-no">
+                  <span class="feature-mark" aria-hidden="true"></span>
+                  <span class="feature-name">Full-body sling lift</span>
+                  <span class="visually-hidden">Does not have this feature</span>
+                </li>
+              </ul>
+
+              <a class="btn btn-primary btn-block" href="contact.html?item=patient-lift&amp;lift=electronic">Text us about this lift</a>
+            </div>
+          </article>
         </div>
       </section>
     </main>
@@ -434,7 +641,8 @@
     <a class="sticky-call" href="sms:+12025256184">Text Us</a>
     <script>
       document.querySelectorAll(".inventory-card").forEach(function (card) {
-        var photo = card.querySelector(".inventory-photo");
+        var photo = card.querySelector("img.inventory-photo");
+        if (!photo) return;
         card.querySelectorAll(".inventory-thumb").forEach(function (thumb) {
           thumb.addEventListener("click", function () {
             photo.src = thumb.getAttribute("data-src");
@@ -445,6 +653,42 @@
           });
         });
       });
+
+      (function () {
+        var headings = {
+          chairs: "Available chairs",
+          beds: "Available beds",
+          lifts: "Available lifts",
+        };
+        var buttons = document.querySelectorAll(".inventory-filter-btn");
+        var cards = document.querySelectorAll(".inventory-card");
+        var heading = document.getElementById("inventory-heading");
+
+        function showKind(kind) {
+          if (!headings[kind]) kind = "chairs";
+          buttons.forEach(function (button) {
+            var current = button.getAttribute("data-show") === kind;
+            button.classList.toggle("is-current", current);
+            button.setAttribute("aria-pressed", current ? "true" : "false");
+          });
+          cards.forEach(function (card) {
+            card.hidden = card.getAttribute("data-kind") !== kind;
+          });
+          heading.textContent = headings[kind];
+          var url = new URL(window.location.href);
+          url.searchParams.set("show", kind);
+          window.history.replaceState({}, "", url);
+        }
+
+        buttons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            showKind(button.getAttribute("data-show"));
+          });
+        });
+
+        var requested = new URLSearchParams(window.location.search).get("show");
+        showKind(requested || "chairs");
+      })();
     </script>
   </body>
 </html>

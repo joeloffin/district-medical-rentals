@@ -210,6 +210,16 @@ PAGES = {
         "crumbs": [("Home", ""), ("HSA/FSA", "hsa-fsa.html")],
         "business": True,
     },
+    "medicare.html": {
+        "title": "Medicare, Insurance, and Private Pay for Lift Chair Rentals",
+        "description": (
+            "District Medical Rentals accepts private pay only. Original Medicare can pay only for a "
+            "qualifying seat lift mechanism, not the chair itself, so most of a lift chair rental stays private pay."
+        ),
+        "path": "medicare.html",
+        "crumbs": [("Home", ""), ("Medicare and private pay", "medicare.html")],
+        "business": True,
+    },
     "rates.html": {
         "title": "Rent a Lift Recliner After Surgery | Weekly Rates",
         "description": (

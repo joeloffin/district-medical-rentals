@@ -429,8 +429,19 @@
     "light-grey": 'would like to book "Light Grey Triple Motor Lift Chair"',
     blue: 'would like to book "Blue Triple Motor Lift Chair"',
   };
+  const bedNotes = {
+    invacare: 'would like to book "Invacare Fully Electric Hospital Bed"',
+    medline: 'would like to book "Medline Semi Electric Hospital Bed"',
+  };
+  const liftNotes = {
+    electronic: 'would like to book "Arjo Sara 3000 Sit-to-Stand Power Patient Lift"',
+  };
   const chair = params.get("chair");
+  const bed = params.get("bed");
+  const lift = params.get("lift");
   if (chairNotes[chair] && form.limitations) form.limitations.value = chairNotes[chair];
+  if (bedNotes[bed] && form.limitations) form.limitations.value = bedNotes[bed];
+  if (liftNotes[lift] && form.limitations) form.limitations.value = liftNotes[lift];
 
   const today = new Date();
   const todayValue = [

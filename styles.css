@@ -2732,6 +2732,39 @@ label.field-hint {
   letter-spacing: -0.03em;
 }
 
+.inventory-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 0 0 1.35rem;
+}
+
+.inventory-filter-btn {
+  min-width: 6.5rem;
+  padding: 0.65rem 1.15rem;
+  border: 2px solid var(--blue-bright);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--blue-dark);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+.inventory-filter-btn:hover,
+.inventory-filter-btn:focus-visible {
+  background: var(--blue-soft);
+}
+
+.inventory-filter-btn.is-current {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+  color: var(--white);
+}
+
 .inventory-list-head {
   display: flex;
   flex-wrap: wrap;
@@ -2758,6 +2791,10 @@ label.field-hint {
   border-radius: var(--radius);
   box-shadow: var(--shadow-md);
   overflow: hidden;
+}
+
+.inventory-card[hidden] {
+  display: none;
 }
 
 .inventory-gallery {

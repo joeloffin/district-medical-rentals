@@ -24,6 +24,38 @@ SITEMAP = ROOT / "sitemap.xml"
 START = date(2026, 10, 23)
 PER_DAY = 3
 
+# Evergreen reads stay on About and in sitemap when this script runs.
+EVERGREEN_READS: list[tuple[date, dict]] = [
+    (
+        date(2026, 12, 29),
+        {
+            "slug": "which-chair-is-right-for-me",
+            "title": "Which chair is right for me?",
+        },
+    ),
+    (
+        date(2026, 12, 29),
+        {
+            "slug": "why-lift-chair-rentals-stay-private-pay",
+            "title": "Why lift chair rentals stay private pay",
+        },
+    ),
+    (
+        date(2026, 12, 29),
+        {
+            "slug": "who-qualifies-for-medicare-seat-lift-coverage",
+            "title": "Who qualifies for Medicare seat lift coverage?",
+        },
+    ),
+    (
+        date(2026, 12, 29),
+        {
+            "slug": "does-medicare-cover-a-lift-chair-rental",
+            "title": "Does Medicare cover a lift chair rental?",
+        },
+    ),
+]
+
 
 def publish_date(index: int) -> date:
     return START + timedelta(days=index // PER_DAY)
@@ -159,7 +191,7 @@ def page_html(day: date, article: dict, related: list[tuple[date, dict]]) -> str
 
 def about_block(published: list[tuple[date, dict]]) -> str:
     items = []
-    for day, article in reversed(published):
+    for day, article in EVERGREEN_READS + list(reversed(published)):
         pretty = f"{day.strftime('%B')} {day.day}, {day.year}"
         items.append(
             "            <li>\n"
@@ -200,7 +232,7 @@ def update_sitemap(published: list[tuple[date, dict]]) -> None:
     base = seo.base_url()
     existing = set(re.findall(r"<loc>(.*?)</loc>", text))
     inserts = []
-    for day, article in published:
+    for day, article in EVERGREEN_READS + published:
         loc = f"{base}/articles/{article['slug']}.html"
         if loc in existing:
             continue
@@ -232,7 +264,10 @@ def main() -> None:
     # files alone so evergreen insurance reads stay published.
     scheduled = {article["slug"] for article in ARTICLES}
     live_slugs = {article["slug"] for _, article in published}
+    protected_slugs = {article["slug"] for _, article in EVERGREEN_READS}
     for path in ARTICLES_DIR.glob("*.html"):
+        if path.stem in protected_slugs:
+            continue
         if path.stem in scheduled and path.stem not in live_slugs:
             path.unlink()
     update_about(published)
