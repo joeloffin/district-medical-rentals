@@ -425,6 +425,7 @@
   const chairNotes = {
     brown: 'would like to book "Brown Power Lift Recliner"',
     red: 'would like to book "Red Power Lift Recliner"',
+    black: 'would like to book "Black Faux Leather Lift Chair"',
     "light-grey": 'would like to book "Light Grey Triple Motor Lift Chair"',
     blue: 'would like to book "Blue Triple Motor Lift Chair"',
   };
